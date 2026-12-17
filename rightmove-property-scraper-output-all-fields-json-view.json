@@ -1,0 +1,3286 @@
+[
+  {
+    "id": 90586494,
+    "url": "https://www.rightmove.co.uk/properties/90586494",
+    "channel": "buy",
+    "status": "available",
+    "price": 240000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£240,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "propertyType": "Block of Apartments",
+    "propertyDescription": "2 bedroom block of apartments for sale",
+    "displayAddress": "Scarbrook Road, CROYDON",
+    "latitude": 51.371515,
+    "longitude": -0.101728,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Modern two bedroom apartment in the heart of Croydon with lift access. Ideally located close to the tram stop and within walking distance of East Croydon Station. Bright and spacious throughout, offering excellent transport links and easy access to shops, restaurants and local amenities",
+    "keyFeatures": [
+      "Modern throughout",
+      "Lift access",
+      "Close to tram stop",
+      "Walking distance to East Croydon Station",
+      "Close to shops, restaurants and local amenities",
+      "Great investment opportunity"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/b4b6d8884/90586494/b4b6d8884864d05ca66b6ce0b7a6332a.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/b4b6d8884/90586494/b4b6d8884864d05ca66b6ce0b7a6332a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/933ae2349/90586494/933ae2349b92f49f3b40abfdd9c6558a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3af7e51f4/90586494/3af7e51f4089874bfdc191c272250092.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a2ac6b538/90586494/a2ac6b5387867379d4fff6ff4586cbd7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e0e7b7543/90586494/e0e7b7543e90ff622c5998ebfe82dea5.jpeg",
+      "https://media.rightmove.co.uk/property-photo/97c1288e7/90586494/97c1288e788fac054717c17eb5abcfc6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b68f07dce/90586494/b68f07dced3fd48df685b81853e91b49.jpeg",
+      "https://media.rightmove.co.uk/property-photo/64e6fc3b3/90586494/64e6fc3b37e7a37f358b84a1384ef3cb.jpeg"
+    ],
+    "imageCount": 8,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-07-07T14:14:37Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-09-01T14:56:33Z",
+    "addedOrReduced": "Reduced on 01/09/2026",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": true,
+    "agent": {
+      "name": "haart",
+      "branch": "Croydon",
+      "branchId": 28964,
+      "phone": "020 3835 6281",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/haart/Croydon-28964.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "**Guide £240,000 - £280,000**\n\nLooking for a stylish home in the heart of Croydon with exceptional transport links? This beautifully presented two bedroom apartment combines modern living with an unbeatable location, making it perfect for first time buyers, professionals and investors.\n\nFinished to a modern standard throughout, this bright and spacious apartment offers well proportioned accommodation designed for comfortable everyday living. Lift access provides added convenience, while the contemporary interior means you can move straight in and start enjoying your new home from day one.\n\nPositioned in the centre of Croydon, the property is just moments from a nearby tram stop and within easy walking distance of East Croydon Station, offering fast and frequent services into Central London and beyond. With an excellent selection of shops, restaurants, cafes and leisure facilities all close by, everything you need is right on your doorstep.\n\nProperties in this central location with modern interiors and outstanding transport connections are always in demand. Arrange your viewing today and discover why this fantastic apartment could be your perfect next move.",
+      "postcode": "CR0 1FN",
+      "ukCountry": "England",
+      "councilTaxBand": null,
+      "councilTaxExempt": false,
+      "annualServiceCharge": 2538,
+      "annualGroundRent": 44,
+      "leaseYearsRemaining": 987,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "Modern throughout",
+        "Lift access",
+        "Close to tram stop",
+        "Walking distance to East Croydon Station",
+        "Close to shops, restaurants and local amenities",
+        "Great investment opportunity"
+      ],
+      "rooms": [
+        {
+          "name": "Lounge/Diner",
+          "dimensions": "29'10\" x 11'9\" (9.10m x 3.60m)",
+          "description": null
+        },
+        {
+          "name": "Master Bedroom",
+          "dimensions": "10'2\" x 9'10\" (3.10m x 3.00m)",
+          "description": null
+        },
+        {
+          "name": "Bedroom Two",
+          "dimensions": "10'2\" x 7'10\" (3.10m x 2.40m)",
+          "description": null
+        },
+        {
+          "name": "Disclaimer",
+          "dimensions": null,
+          "description": "haart offer a professional, ARLA accredited Lettings and Management Service. If you are considering renting your property in order to purchase, are looking at buy to let or would like a free review of your portfolio, please call the Lettings Manager on the above number.<br /><br /><br /><br />haart is the seller's agent for this property. Your conveyancer is legally responsible for ensuring any purchase agreement fully protects your position. We make detailed enquiries of the seller to ensure the information provided is as accurate as possible. Please inform us if you become aware of any information being inaccurate.<br /><br /><br /><br />Photos in this listing may be digitally enhanced or altered for illustrative or marketing purposes. Where applicable, furniture, decoration, landscaping or other features shown may not reflect the property in its current form. Please refer to the description and ask the agent to confirm the current condition and features before relying on any image."
+        }
+      ],
+      "nearestStations": [
+        {
+          "name": "George Street Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.2
+        },
+        {
+          "name": "Church Street Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.19
+        },
+        {
+          "name": "Centrale Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.3
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/b4b6d8884/90586494/b4b6d8884864d05ca66b6ce0b7a6332a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/933ae2349/90586494/933ae2349b92f49f3b40abfdd9c6558a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3af7e51f4/90586494/3af7e51f4089874bfdc191c272250092.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a2ac6b538/90586494/a2ac6b5387867379d4fff6ff4586cbd7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e0e7b7543/90586494/e0e7b7543e90ff622c5998ebfe82dea5.jpeg",
+        "https://media.rightmove.co.uk/property-photo/97c1288e7/90586494/97c1288e788fac054717c17eb5abcfc6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b68f07dce/90586494/b68f07dced3fd48df685b81853e91b49.jpeg",
+        "https://media.rightmove.co.uk/property-photo/64e6fc3b3/90586494/64e6fc3b37e7a37f358b84a1384ef3cb.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/5b8bd2417/90586494/5b8bd24178637c4197f96c4174927020.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/442dc5cdc/90586494/442dc5cdce77f47ece17adcb1863ba69.png"
+      ],
+      "brochureUrls": [
+        "https://reports.sprift.com/property-report/?access_report_id=5359049",
+        "https://www.haart.co.uk/HRT032010993"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3835 6281"
+    },
+    "detailsStatus": "ok",
+    "change": "new",
+    "previousPrice": null,
+    "previousStatus": null
+  },
+  {
+    "id": 92707050,
+    "url": "https://www.rightmove.co.uk/properties/92707050",
+    "channel": "buy",
+    "status": "available",
+    "price": 360000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£360,000",
+    "priceQualifier": null,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "propertyType": "Flat",
+    "propertyDescription": "2 bedroom flat for sale",
+    "displayAddress": "Pearson Building, 8 Station Road, Croydon, London, CR0",
+    "latitude": 51.377876,
+    "longitude": -0.103009,
+    "tenure": null,
+    "floorAreaSqFt": 828,
+    "summary": "A stylish two-bedroom, two-bathroom apartment featuring a private winter garden, set within the impressive Pearson Building at the sought-after London Square development in Croydon. The property offers a bright and spacious open-plan kitchen and living area, complemented by floor-to-ce...",
+    "keyFeatures": [
+      "TWO BEDROOMS",
+      "TWO BATHROOMS",
+      "WINTER GARDEN",
+      "24-HOUR CONCIERGE",
+      "CYCLE STORAGE",
+      "COMMUNAL TERRACE",
+      "A WEALTH OF LOCAL AMENITIES",
+      "0.1 MI TO WEST CROYDON STATION",
+      "NEARBY EAST CROYDON STATION"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/1b0d7bf45/92707050/1b0d7bf45f8763f6803fab6af8c5fec7.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/1b0d7bf45/92707050/1b0d7bf45f8763f6803fab6af8c5fec7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/94888f679/92707050/94888f67988033d6a1665aad13d45853.jpeg",
+      "https://media.rightmove.co.uk/property-photo/229b29ae6/92707050/229b29ae6fb0baf6048d25bf06a6718f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f16ae0531/92707050/f16ae0531940c79736a76563012f0a22.jpeg",
+      "https://media.rightmove.co.uk/property-photo/84d355926/92707050/84d35592698fdbf9f94db0b03154f502.jpeg",
+      "https://media.rightmove.co.uk/property-photo/dabc9d7bf/92707050/dabc9d7bf94685725c1d29930d78ec8e.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a79c18c5a/92707050/a79c18c5afb4ef50ee264613dded0b86.jpeg",
+      "https://media.rightmove.co.uk/property-photo/7d80c0647/92707050/7d80c0647fe45a9cc93e1b1f164f4753.jpeg",
+      "https://media.rightmove.co.uk/property-photo/58f100fe6/92707050/58f100fe666ce730a974ad2a101190f7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/4c895de81/92707050/4c895de8115f7aef886d27ac692d6b6d.jpeg"
+    ],
+    "imageCount": 10,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-09-03T14:48:37Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T18:49:32Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": true,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Chase Evans",
+      "branch": "Greenwich",
+      "branchId": 143039,
+      "phone": "020 3869 5958",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Chase-Evans/Greenwich-143039.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "A stylish two-bedroom, two-bathroom apartment featuring a private winter garden, set within the impressive Pearson Building at the sought-after London Square development in Croydon.\n\nThe property offers a bright and spacious open-plan kitchen and living area, complemented by floor-to-ceiling glazing that floods the space with natural light. There are two well-proportioned double bedrooms, with the principal bedroom benefiting from a sleek en-suite shower room, alongside a contemporary family bathroom.\n\nFurther highlights include underfloor heating, a high-specification integrated kitchen with premium appliances, fitted wardrobes and modern smart bathroom fittings. The winter garden also provides an additional versatile space.\n\n\rLondon Square Croydon provides a 24-hour concierge, secure cycle storage and three residents' landscaped terraces.\n\nWest Croydon Rail Station runs London Overground trains to Highbury & Islington and Tram services to Beckenham Junction, East Croydon and Wimbledon.\n\nEast Croydon Station is a short distance away from the development and runs rail services to Central London, Gatwick and South of England.\n\nTenure - Leasehold\nLength of lease (years remaining) 996 remaining\nAnnual ground rent amount (£) na\nGround rent review period (year/month)\nAnnual service charge amount (£) £3,700.00 per year\nService charge review period (year/month) yearly\nCouncil - Croydon, Band C",
+      "postcode": "CR0 2YT",
+      "ukCountry": "England",
+      "councilTaxBand": "D",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 434.78,
+      "sizeSqFt": 828,
+      "keyFeatures": [
+        "TWO BEDROOMS",
+        "TWO BATHROOMS",
+        "WINTER GARDEN",
+        "24-HOUR CONCIERGE",
+        "CYCLE STORAGE",
+        "COMMUNAL TERRACE",
+        "A WEALTH OF LOCAL AMENITIES",
+        "0.1 MI TO WEST CROYDON STATION",
+        "NEARBY EAST CROYDON STATION"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "West Croydon Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM",
+            "LONDON_OVERGROUND"
+          ],
+          "distanceMiles": 0.03
+        },
+        {
+          "name": "Centrale Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.15
+        },
+        {
+          "name": "Wellesley Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.29
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/1b0d7bf45/92707050/1b0d7bf45f8763f6803fab6af8c5fec7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/94888f679/92707050/94888f67988033d6a1665aad13d45853.jpeg",
+        "https://media.rightmove.co.uk/property-photo/229b29ae6/92707050/229b29ae6fb0baf6048d25bf06a6718f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f16ae0531/92707050/f16ae0531940c79736a76563012f0a22.jpeg",
+        "https://media.rightmove.co.uk/property-photo/84d355926/92707050/84d35592698fdbf9f94db0b03154f502.jpeg",
+        "https://media.rightmove.co.uk/property-photo/dabc9d7bf/92707050/dabc9d7bf94685725c1d29930d78ec8e.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a79c18c5a/92707050/a79c18c5afb4ef50ee264613dded0b86.jpeg",
+        "https://media.rightmove.co.uk/property-photo/7d80c0647/92707050/7d80c0647fe45a9cc93e1b1f164f4753.jpeg",
+        "https://media.rightmove.co.uk/property-photo/58f100fe6/92707050/58f100fe666ce730a974ad2a101190f7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/4c895de81/92707050/4c895de8115f7aef886d27ac692d6b6d.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/b16a315f3/92707050/b16a315f39b85cc6f1cf20eae916ea8f.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/2f64d9b46/92707050/2f64d9b46f4a9dd5719320a530afcaf0.png"
+      ],
+      "brochureUrls": [
+        "https://assets.reapit.net/loc/live/pdf.php?p=CEG260007&t=S"
+      ],
+      "virtualTourCount": 1,
+      "agentPhone": "020 3869 5958"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 360000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96539055,
+    "url": "https://www.rightmove.co.uk/properties/96539055",
+    "channel": "buy",
+    "status": "available",
+    "price": 750000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£750,000",
+    "priceQualifier": null,
+    "bedrooms": 5,
+    "bathrooms": 1,
+    "propertyType": "Semi-Detached",
+    "propertyDescription": "5 bedroom semi-detached house for sale",
+    "displayAddress": "Blenheim Park Road, South Croydon, CR2",
+    "latitude": 51.3523,
+    "longitude": -0.10122,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": 1751,
+    "summary": "Well arranged over 3 floors, this 5 bedroom property offers ample space throughout with a generous reception room, separate dining room, 5 well-proportioned bedrooms and a superb location.",
+    "keyFeatures": [
+      "5 bedroom freehold property set over 3 floors",
+      "Potential to renovate",
+      "Generous reception room and a separate dining room",
+      "Smart kitchen and breakfast room",
+      "5 well-proportioned bedrooms, further room for a study/home office",
+      "Bathroom with a separate wc",
+      "Moments from amenities and transport links"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/cd2f8a1ef/96539055/cd2f8a1ef2159869b6a34cbfcce36121.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/cd2f8a1ef/96539055/cd2f8a1ef2159869b6a34cbfcce36121.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d008ed4af/96539055/d008ed4af78f6b6602699a022d86e2c6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/361535258/96539055/3615352585274400cc27d8e6825775d1.jpeg",
+      "https://media.rightmove.co.uk/property-photo/78c39cad9/96539055/78c39cad9f8639eb1c1fcf9cd3f2a749.jpeg",
+      "https://media.rightmove.co.uk/property-photo/aaa4f7eb7/96539055/aaa4f7eb7adb68126cb2e230f1f48890.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a77db252f/96539055/a77db252f7df2b1c6cb35ed4d4307de1.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2e7bae8fe/96539055/2e7bae8fe80952c4430ceeb3ae7daade.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5d1874ad1/96539055/5d1874ad114ebad5d66b22d63343e25f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/261b74220/96539055/261b742207b086d94b026cb8b05d68fe.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2e077eaf7/96539055/2e077eaf70fe2d70f5ad114cd6847893.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e84504c97/96539055/e84504c97b70895c6276ba4c2c0d7623.jpeg",
+      "https://media.rightmove.co.uk/property-photo/8e71d88d0/96539055/8e71d88d003318ac127b8568a74c55f7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1d7771861/96539055/1d7771861f14679b17741fb0eaed13b6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/ec929d045/96539055/ec929d04589d9a9d5d0377dfcc151244.jpeg"
+    ],
+    "imageCount": 14,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T18:35:29Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T18:41:04Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Foxtons",
+      "branch": "Croydon",
+      "branchId": 130309,
+      "phone": "020 3907 3418",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Foxtons/Croydon-130309.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "Well arranged over 3 floors, this 5 bedroom property offers ample space throughout with a generous reception room, separate dining room, 5 well-proportioned bedrooms and a superb location.\r\nBlenheim Park Road is situated within a short distance to the fantastic range of amenities offered on Brighton Road, while Croydon Town Centre is also nearby.\r\nPlease use the reference CHPK4544446 when contacting Foxtons.",
+      "postcode": "CR2 6BG",
+      "ukCountry": "England",
+      "councilTaxBand": "TBC",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 428.33,
+      "sizeSqFt": 1751,
+      "keyFeatures": [
+        "5 bedroom freehold property set over 3 floors",
+        "Potential to renovate",
+        "Generous reception room and a separate dining room",
+        "Smart kitchen and breakfast room",
+        "5 well-proportioned bedrooms, further room for a study/home office",
+        "Bathroom with a separate wc",
+        "Moments from amenities and transport links"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Purley Oaks Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.39
+        },
+        {
+          "name": "Sanderstead Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.42
+        },
+        {
+          "name": "South Croydon Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.8
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/cd2f8a1ef/96539055/cd2f8a1ef2159869b6a34cbfcce36121.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d008ed4af/96539055/d008ed4af78f6b6602699a022d86e2c6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/361535258/96539055/3615352585274400cc27d8e6825775d1.jpeg",
+        "https://media.rightmove.co.uk/property-photo/78c39cad9/96539055/78c39cad9f8639eb1c1fcf9cd3f2a749.jpeg",
+        "https://media.rightmove.co.uk/property-photo/aaa4f7eb7/96539055/aaa4f7eb7adb68126cb2e230f1f48890.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a77db252f/96539055/a77db252f7df2b1c6cb35ed4d4307de1.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2e7bae8fe/96539055/2e7bae8fe80952c4430ceeb3ae7daade.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5d1874ad1/96539055/5d1874ad114ebad5d66b22d63343e25f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/261b74220/96539055/261b742207b086d94b026cb8b05d68fe.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2e077eaf7/96539055/2e077eaf70fe2d70f5ad114cd6847893.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e84504c97/96539055/e84504c97b70895c6276ba4c2c0d7623.jpeg",
+        "https://media.rightmove.co.uk/property-photo/8e71d88d0/96539055/8e71d88d003318ac127b8568a74c55f7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1d7771861/96539055/1d7771861f14679b17741fb0eaed13b6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/ec929d045/96539055/ec929d04589d9a9d5d0377dfcc151244.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/54cd4e826/96539055/54cd4e8260784794e26618e72b81d047.png"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [
+        "https://www.foxtons.co.uk/properties-for-sale/cr2/chpk4544446"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3907 3418"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 750000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 89246058,
+    "url": "https://www.rightmove.co.uk/properties/89246058",
+    "channel": "buy",
+    "status": "available",
+    "price": 90000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£90,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "propertyType": "Flat",
+    "propertyDescription": "1 bedroom flat for sale",
+    "displayAddress": "Cross Road, Cumberland Court, CR0",
+    "latitude": 51.379263,
+    "longitude": -0.091001,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": 533,
+    "summary": "For Sale by Pattinson Auction | One Bedroom | Guide Price £130,000Cash buyers exclusively!A spacious one-bedroom apartment offering fantastic potential with stunning panoramic views across Croydon and the surrounding skyline.",
+    "keyFeatures": [
+      "For Sale by Auction",
+      "Cash buyers exclusively",
+      "£2,055.12 per annum",
+      "Ground rent: £60",
+      "Lease term: 48 years remaining appx",
+      "Spacious Reception Room with Views",
+      "Separate Modern Kitchen",
+      "Secure Entry System",
+      "Close to East Croydon Station & Town Centre",
+      "Ideal Investment or First-Time Purchase"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/f0d807109/89246058/f0d80710924993b136a94bd97bd845ea.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/f0d807109/89246058/f0d80710924993b136a94bd97bd845ea.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5d3b90889/89246058/5d3b90889415b19c6cbeea0c4facd707.png",
+      "https://media.rightmove.co.uk/property-photo/f46f9949e/89246058/f46f9949e6e073559d9906047c11137b.png",
+      "https://media.rightmove.co.uk/property-photo/075cdd36c/89246058/075cdd36c26f3fd5c5a8f337a29f5ddb.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e42303fa0/89246058/e42303fa07cf922cc4003687ae05638d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/0ca15e021/89246058/0ca15e0214e8692724e991e429a33117.png",
+      "https://media.rightmove.co.uk/property-photo/dfc99b725/89246058/dfc99b725d53631a8d8d8d13cc3d454b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6ab9157a8/89246058/6ab9157a8284fd9b88c2c2e4cf1536e5.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2a00bc250/89246058/2a00bc2509e3c72c340160ddf389505d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/45e0b9fb7/89246058/45e0b9fb7c41c84f843f818dbfbe72a9.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3a5c15258/89246058/3a5c1525825465f5b9f0937c1070abf7.jpeg"
+    ],
+    "imageCount": 11,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-06-03T13:34:12Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T17:18:25Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": true,
+    "isFeatured": false,
+    "agent": {
+      "name": "Neighbour Estate Agent",
+      "branch": "London",
+      "branchId": 227705,
+      "phone": "020 3872 3473",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Neighbour-Estate-Agent/London-227705.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "For Sale by Pattinson Auction | One Bedroom | Guide Price £130,000\nCash buyers exclusively!\nA spacious one-bedroom apartment offering fantastic potential with stunning panoramic views across Croydon and the surrounding skyline. Situated on a higher floor, this bright and airy property benefits from large windows allowing an abundance of natural light throughout.\nThe accommodation comprises a generous reception room, separate kitchen, well-proportioned double bedroom, and bathroom. The property would make an ideal first-time purchase or investment opportunity.\nA true highlight of this apartment is the incredible far-reaching view over Croydon, creating a bright and impressive living environment both day and night. Conveniently located close to local amenities, excellent transport links, and nearby stations offering easy access into Central London.\nEarly viewing is highly recommended.",
+      "postcode": "CR0 6TE",
+      "ukCountry": "England",
+      "councilTaxBand": "B",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 168.86,
+      "sizeSqFt": 533,
+      "keyFeatures": [
+        "For Sale by Auction",
+        "Cash buyers exclusively",
+        "£2,055.12 per annum",
+        "Ground rent: £60",
+        "Lease term: 48 years remaining appx",
+        "Spacious Reception Room with Views",
+        "Separate Modern Kitchen",
+        "Secure Entry System",
+        "Close to East Croydon Station &amp; Town Centre",
+        "Ideal Investment or First-Time Purchase"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Lebanon Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.29
+        },
+        {
+          "name": "East Croydon Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM"
+          ],
+          "distanceMiles": 0.32
+        },
+        {
+          "name": "Wellesley Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.38
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": false,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/f0d807109/89246058/f0d80710924993b136a94bd97bd845ea.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5d3b90889/89246058/5d3b90889415b19c6cbeea0c4facd707.png",
+        "https://media.rightmove.co.uk/property-photo/f46f9949e/89246058/f46f9949e6e073559d9906047c11137b.png",
+        "https://media.rightmove.co.uk/property-photo/075cdd36c/89246058/075cdd36c26f3fd5c5a8f337a29f5ddb.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e42303fa0/89246058/e42303fa07cf922cc4003687ae05638d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/0ca15e021/89246058/0ca15e0214e8692724e991e429a33117.png",
+        "https://media.rightmove.co.uk/property-photo/dfc99b725/89246058/dfc99b725d53631a8d8d8d13cc3d454b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6ab9157a8/89246058/6ab9157a8284fd9b88c2c2e4cf1536e5.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2a00bc250/89246058/2a00bc2509e3c72c340160ddf389505d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/45e0b9fb7/89246058/45e0b9fb7c41c84f843f818dbfbe72a9.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3a5c15258/89246058/3a5c1525825465f5b9f0937c1070abf7.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/3df8cf261/89246058/3df8cf2612a934366f67b7b1fb8e1e15.jpeg"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3872 3473"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 90000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 89518632,
+    "url": "https://www.rightmove.co.uk/properties/89518632",
+    "channel": "buy",
+    "status": "available",
+    "price": 90000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£90,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "propertyType": "Flat",
+    "propertyDescription": "1 bedroom flat for sale",
+    "displayAddress": "21 Cross Road, Croydon, London, CR0 6TE",
+    "latitude": 51.3783,
+    "longitude": -0.0918,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "For Sale by Situated on a higher floor, this bright and airy property benefits from large windows allowing an abundance of natural light throughout. The accommodation comprises a generous reception room, separate kitchen, well-proportioned double bedroom, and bathroom. The property would make ...",
+    "keyFeatures": [
+      "Being Sold via Secure Sale online bidding. Terms and Conditions apply.",
+      "Cash buyers exclusively",
+      "£2,055.12 per annum",
+      "Ground rent: £60",
+      "Lease term: 48 years remaining appx",
+      "Spacious Reception Room with Views",
+      "Separate Modern Kitchen",
+      "Secure Entry System",
+      "Close to East Croydon Station & Town Centre",
+      "Ideal Investment or First-Time Purchase"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/b8150675a/89518632/b8150675a52f6b2f58ebf9f3854cd284.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/b8150675a/89518632/b8150675a52f6b2f58ebf9f3854cd284.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5533764be/89518632/5533764bed164eeb306d969607494a1d.png",
+      "https://media.rightmove.co.uk/property-photo/88ff2af0c/89518632/88ff2af0cba1965da316da7aefb2d7e7.png",
+      "https://media.rightmove.co.uk/property-photo/ab7aadb3c/89518632/ab7aadb3cca560ac742e0e06fc9ffe84.jpeg",
+      "https://media.rightmove.co.uk/property-photo/012e1ab40/89518632/012e1ab40254d20b6f5d4842b7e3549a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/ad39d980a/89518632/ad39d980aa10807aa1d8b20ee43355e0.png",
+      "https://media.rightmove.co.uk/property-photo/abfb76ca6/89518632/abfb76ca6a29907bd93ececf2cc95982.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f811e1a42/89518632/f811e1a42202e269bf1d52de042b6d37.jpeg",
+      "https://media.rightmove.co.uk/property-photo/24efc047b/89518632/24efc047bebb9115ac488ad6fb043e2c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/adebc96cb/89518632/adebc96cb23aa49b3752f09ff00e3437.jpeg",
+      "https://media.rightmove.co.uk/property-photo/105bfd549/89518632/105bfd549b5c25276a0e3132c6a9057b.jpeg"
+    ],
+    "imageCount": 11,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-06-10T09:04:04Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T17:01:09Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": true,
+    "isFeatured": false,
+    "agent": {
+      "name": "Pattinson Estate Agents",
+      "branch": "Auction",
+      "branchId": 74660,
+      "phone": "0191 625 0242",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Pattinson-Estate-Agents/Auction-74660.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "For Sale by Situated on a higher floor, this bright and airy property benefits from large windows allowing an abundance of natural light throughout.\r\n\r\nThe accommodation comprises a generous reception room, separate kitchen, well-proportioned double bedroom, and bathroom. The property would make an ideal first-time purchase or investment opportunity.\r\n\r\nA true highlight of this apartment is the incredible far-reaching view over Croydon, creating a bright and impressive living environment both day and night. Conveniently located close to local amenities, excellent transport links, and nearby stations offering easy access into Central London.\r\n\nCouncil Tax Band: B\r\nTenure: Leasehold\r\nLength of Lease: 48\r\nAnnual Ground Rent Amount: £60.00\r\nAnnual Service Charge Amount: £2,100.00",
+      "postcode": "CR0 6TE",
+      "ukCountry": "England",
+      "councilTaxBand": "B",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": 48,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "Being Sold via Secure Sale online bidding. Terms and Conditions apply.",
+        "Cash buyers exclusively",
+        "£2,055.12 per annum",
+        "Ground rent: £60",
+        "Lease term: 48 years remaining appx",
+        "Spacious Reception Room with Views",
+        "Separate Modern Kitchen",
+        "Secure Entry System",
+        "Close to East Croydon Station &amp; Town Centre",
+        "Ideal Investment or First-Time Purchase"
+      ],
+      "rooms": [
+        {
+          "name": "Auctioneers Additional Comments",
+          "dimensions": null,
+          "description": "Pattinson Auction are referred to as The Auctioneer. This auction lot is being sold by either conditional (Modern) or unconditional (Traditional) auction terms and overseen by The Auctioneer. The method of auction sale and the applicable terms and conditions are found on the lot page of this property on The Auctioneers website. The property is available to view strictly by appointment only via any Marketing Agent or The Auctioneer. Please be aware that any enquiry, bid or viewing of the subject property will require your details to be shared between any marketing agent and The Auctioneer so that matters can be dealt with effectively. The property is being sold via a transparent online auction. To submit a bid, all bidders must adhere to a verification of identity process in line with Anti Money Laundering procedures. Bids can be submitted at any time and from anywhere."
+        },
+        {
+          "name": "Auctioneers Additional Comments",
+          "dimensions": null,
+          "description": "The advertised price is commonly referred to as a Starting Bid or Guide Price and is accompanied by a Reserve Price. The Reserve Price is confidential to the seller and The Auctioneer and will typically be within a range above or below 10% of the Guide Price or Starting Bid. These prices are subject to change. An auction can be closed at any time, with The Auctioneer permitting the property (the lot) to be sold prior to the end of the auction. A Legal Pack associated with this property is available to view upon request and contains details relevant to the legal documentation, enabling all interested parties to make an informed decision prior to bidding. The Legal Pack will also outline the buyers obligations and sellers commitments. It is strongly advised that you seek the counsel of a solicitor prior to proceeding with any property and/or Land Title purchase."
+        },
+        {
+          "name": "Auctioneers Additional Comments",
+          "dimensions": null,
+          "description": "In order to secure the property and ensure commitment from the seller, upon exchange of contracts the successful bidder will be expected to pay a non-refundable deposit equivalent to 5% of the purchase price. The deposit will form part of the purchase price. A non-refundable reservation fee of up to 6% inc VAT (subject to a minimum fee which could be up to 7,200 inc VAT) is also payable upon agreement of sale. The Reservation Fee is in addition to the agreed purchase price, and consideration should be given by the purchaser to any Stamp Duty Land Tax liability associated with the overall purchase costs. Both the Marketing Agent and The Auctioneer may consider it necessary or beneficial to pass customer details to third-party service suppliers, from whom a referral fee may be received. There is no requirement or obligation to use any recommended suppliers or services."
+        }
+      ],
+      "nearestStations": [
+        {
+          "name": "Lebanon Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.28
+        },
+        {
+          "name": "East Croydon Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM"
+          ],
+          "distanceMiles": 0.24
+        },
+        {
+          "name": "Wellesley Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.31
+        }
+      ],
+      "features": {
+        "parking": [
+          "Permit"
+        ],
+        "garden": [],
+        "heating": [
+          "Gas"
+        ],
+        "electricity": [
+          "Mains supply"
+        ],
+        "water": [
+          "Mains supply"
+        ],
+        "sewerage": [
+          "Mains supply"
+        ],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": false,
+      "listedBuilding": false,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/b8150675a/89518632/b8150675a52f6b2f58ebf9f3854cd284.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5533764be/89518632/5533764bed164eeb306d969607494a1d.png",
+        "https://media.rightmove.co.uk/property-photo/88ff2af0c/89518632/88ff2af0cba1965da316da7aefb2d7e7.png",
+        "https://media.rightmove.co.uk/property-photo/ab7aadb3c/89518632/ab7aadb3cca560ac742e0e06fc9ffe84.jpeg",
+        "https://media.rightmove.co.uk/property-photo/012e1ab40/89518632/012e1ab40254d20b6f5d4842b7e3549a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/ad39d980a/89518632/ad39d980aa10807aa1d8b20ee43355e0.png",
+        "https://media.rightmove.co.uk/property-photo/abfb76ca6/89518632/abfb76ca6a29907bd93ececf2cc95982.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f811e1a42/89518632/f811e1a42202e269bf1d52de042b6d37.jpeg",
+        "https://media.rightmove.co.uk/property-photo/24efc047b/89518632/24efc047bebb9115ac488ad6fb043e2c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/adebc96cb/89518632/adebc96cb23aa49b3752f09ff00e3437.jpeg",
+        "https://media.rightmove.co.uk/property-photo/105bfd549/89518632/105bfd549b5c25276a0e3132c6a9057b.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/5cefb160c/89518632/5cefb160c849b6de745c359e8c3e882d.jpeg"
+      ],
+      "epcUrls": [
+        "https://paccess.pattinson.co.uk/epc/generate/512526"
+      ],
+      "brochureUrls": [
+        "https://www.pattinson.co.uk/property/particulars/512526"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "0191 625 0242"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 90000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 93708783,
+    "url": "https://www.rightmove.co.uk/properties/93708783",
+    "channel": "buy",
+    "status": "available",
+    "price": 360000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£360,000",
+    "priceQualifier": null,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "propertyType": "Flat",
+    "propertyDescription": "2 bedroom flat for sale",
+    "displayAddress": "Pearson Building, Station Road, London, CR0",
+    "latitude": 51.378492,
+    "longitude": -0.101652,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": 751,
+    "summary": "Enjoy skyline views from your own private winter garden, 12 floors up in central Croydon. This chain-free two-bedroom, two-bathroom apartment offers around 830 sq ft of bright, modern space, including an 18ft open-plan kitchen, living and dining room. The main bedroom has windows on two sides, bu...",
+    "keyFeatures": [
+      "Private Winter Garden with Skyline Views",
+      "Chain-Free - Move In Quickly",
+      "2 Double Bedrooms, 2 Bathrooms (1 En-Suite)",
+      "12th Floor, 751 Sq Ft + 83 Sq Ft Winter Garden",
+      "2 Min Walk to West Croydon Station",
+      "Rooftop Garden, Gym & Residents' Lounge",
+      "24-Hour Concierge",
+      "18ft Open-Plan Kitchen, Living & Dining",
+      "Low Running Costs - EPC B & Underfloor Heating",
+      "999-Year Lease (from 2023) & No Ground Rent"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/14fcd5a6e/93708783/14fcd5a6ecfc75f2760c111dbe0da975.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/14fcd5a6e/93708783/14fcd5a6ecfc75f2760c111dbe0da975.jpeg",
+      "https://media.rightmove.co.uk/property-photo/fd6608540/93708783/fd6608540c8be881aecb5d23ec8b1483.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c9f77039b/93708783/c9f77039b2927b982ba30de03a6ecd82.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e67164fc2/93708783/e67164fc296b2eef46b1b551621dc16c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/74d6e2ace/93708783/74d6e2ace00c387135541f96a3417617.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a4c6339c9/93708783/a4c6339c914cda76bac2e881d5ca9788.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d90060bf3/93708783/d90060bf30e6bbb5bb2b79cc33c2a8c4.jpeg",
+      "https://media.rightmove.co.uk/property-photo/8abd3204c/93708783/8abd3204c18eb9123fc58f1358f15078.jpeg",
+      "https://media.rightmove.co.uk/property-photo/03df64692/93708783/03df64692bc8ad245dd8f692d6ff09fb.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5b8727d83/93708783/5b8727d83c11a2c80451362c17e12015.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9f2cd975c/93708783/9f2cd975c15bc597c85c7b505af28415.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b7faa56e7/93708783/b7faa56e73fe4dae7a1da5df95cb6c63.jpeg",
+      "https://media.rightmove.co.uk/property-photo/033d00e50/93708783/033d00e50d08891db069be7c887f85d0.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c8ca6c03b/93708783/c8ca6c03bc55032afbb7b30a67d759a5.jpeg",
+      "https://media.rightmove.co.uk/property-photo/899a97c1a/93708783/899a97c1ab572e7dc707f0f34434e1a7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/109f8cafb/93708783/109f8cafbd0282dff0a001f8c1f3a5fc.jpeg",
+      "https://media.rightmove.co.uk/property-photo/08b4b4144/93708783/08b4b414437ceec855d0cc4a59738d1a.jpeg"
+    ],
+    "imageCount": 17,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-09-29T15:35:45Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T15:21:28Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Jameson Knight Wapping",
+      "branch": "London",
+      "branchId": 88770,
+      "phone": "020 4538 2502",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Jameson-Knight-Wapping/London-88770.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "Step into your own private winter garden and take in the views across Croydon from the 12th floor. This chain-free two-bedroom, two-bathroom apartment offers around 830 sq ft of bright, modern living, finished to a high standard and ready to move straight into.\n\nThe kitchen, dining and living room is bright and generous at over 18ft by 14ft, with high ceilings and a smart, modern fitted kitchen. Sliding doors open onto a private winter garden, a glazed outdoor room you can use in every season, whether for morning coffee in the sun or a quiet spot to read on a rainy afternoon.\n\nThe main bedroom is a calm, light-filled retreat with windows on two sides, built-in wardrobes and its own en-suite shower room. The second bedroom is a comfortable double with built-in storage, and the family bathroom includes a bath. Two hall cupboards provide excellent storage. Underfloor heating keeps the apartment cosy, full-fibre broadband keeps you connected, and an EPC rating of B (86) means impressively low running costs.\n\nResidents have a 24-hour concierge, a gym, a residents' lounge, a rooftop garden and landscaped communal gardens. Secure entryphone access and parking options including covered, off-street and underground spaces complete the package.\n\nWest Croydon station is just a two-minute walk away, with Overground connections, and there are plenty of bus routes, restaurants, bars and schools nearby. Offered chain-free, it allows for a smooth, hassle-free purchase.\n\nThe property is offered on a 999-year leasehold from 2023, with a service charge of £3,528 per annum.\n\nIt falls within Council Tax Band D with the London Borough of Croydon and has an EPC rating of B (86). Mains electricity, water and sewerage are connected, along with full-fibre broadband, and there is no gas supply. There has been no flooding in the last five years and there are no rights of way affecting the property.\n\nPlease note the property is subject to certain restrictions and easements, and further details are available on request.",
+      "postcode": "CR0 2YT",
+      "ukCountry": "England",
+      "councilTaxBand": "D",
+      "councilTaxExempt": false,
+      "annualServiceCharge": 3528,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": 997,
+      "tenureMessage": null,
+      "pricePerSqFt": 479.36,
+      "sizeSqFt": 751,
+      "keyFeatures": [
+        "Private Winter Garden with Skyline Views",
+        "Chain-Free - Move In Quickly",
+        "2 Double Bedrooms, 2 Bathrooms (1 En-Suite)",
+        "12th Floor, 751 Sq Ft + 83 Sq Ft Winter Garden",
+        "2 Min Walk to West Croydon Station",
+        "Rooftop Garden, Gym &amp; Residents' Lounge",
+        "24-Hour Concierge",
+        "18ft Open-Plan Kitchen, Living &amp; Dining",
+        "Low Running Costs - EPC B &amp; Underfloor Heating",
+        "999-Year Lease (from 2023) &amp; No Ground Rent"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "West Croydon Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM",
+            "LONDON_OVERGROUND"
+          ],
+          "distanceMiles": 0.04
+        },
+        {
+          "name": "Centrale Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.21
+        },
+        {
+          "name": "Wellesley Road Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.27
+        }
+      ],
+      "features": {
+        "parking": [
+          "Covered",
+          "Off street"
+        ],
+        "garden": [
+          "Communal garden"
+        ],
+        "heating": [
+          "Electric",
+          "Double glazing",
+          "Underfloor heating",
+          "Under floor"
+        ],
+        "electricity": [
+          "Mains supply"
+        ],
+        "water": [
+          "Mains supply"
+        ],
+        "sewerage": [
+          "Mains supply"
+        ],
+        "broadband": [
+          "FTTP (fibre to the premises)"
+        ],
+        "accessibility": [
+          "Lift access"
+        ]
+      },
+      "floodedInLastFiveYears": false,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/14fcd5a6e/93708783/14fcd5a6ecfc75f2760c111dbe0da975.jpeg",
+        "https://media.rightmove.co.uk/property-photo/fd6608540/93708783/fd6608540c8be881aecb5d23ec8b1483.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c9f77039b/93708783/c9f77039b2927b982ba30de03a6ecd82.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e67164fc2/93708783/e67164fc296b2eef46b1b551621dc16c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/74d6e2ace/93708783/74d6e2ace00c387135541f96a3417617.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a4c6339c9/93708783/a4c6339c914cda76bac2e881d5ca9788.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d90060bf3/93708783/d90060bf30e6bbb5bb2b79cc33c2a8c4.jpeg",
+        "https://media.rightmove.co.uk/property-photo/8abd3204c/93708783/8abd3204c18eb9123fc58f1358f15078.jpeg",
+        "https://media.rightmove.co.uk/property-photo/03df64692/93708783/03df64692bc8ad245dd8f692d6ff09fb.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5b8727d83/93708783/5b8727d83c11a2c80451362c17e12015.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9f2cd975c/93708783/9f2cd975c15bc597c85c7b505af28415.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b7faa56e7/93708783/b7faa56e73fe4dae7a1da5df95cb6c63.jpeg",
+        "https://media.rightmove.co.uk/property-photo/033d00e50/93708783/033d00e50d08891db069be7c887f85d0.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c8ca6c03b/93708783/c8ca6c03bc55032afbb7b30a67d759a5.jpeg",
+        "https://media.rightmove.co.uk/property-photo/899a97c1a/93708783/899a97c1ab572e7dc707f0f34434e1a7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/109f8cafb/93708783/109f8cafbd0282dff0a001f8c1f3a5fc.jpeg",
+        "https://media.rightmove.co.uk/property-photo/08b4b4144/93708783/08b4b414437ceec855d0cc4a59738d1a.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/f38733bbc/93708783/f38733bbc12b9e046ea896fa45bb737f.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/b394f0a26/93708783/b394f0a260c7df41ec07ac78cef83cea.png"
+      ],
+      "brochureUrls": [
+        "https://media.rightmove.co.uk/property-brochure/6bebd94ef/93708783/6bebd94ef9bfb16b29d852620341e3cc.pdf"
+      ],
+      "virtualTourCount": 1,
+      "agentPhone": "020 4538 2502"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 360000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 88782549,
+    "url": "https://www.rightmove.co.uk/properties/88782549",
+    "channel": "buy",
+    "status": "available",
+    "price": 35000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£35,000",
+    "priceQualifier": null,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "propertyType": "Flat",
+    "propertyDescription": "1 bedroom flat for sale",
+    "displayAddress": "Sunny Bank, London",
+    "latitude": 51.400718,
+    "longitude": -0.072044,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Being Sold via Secure Sale online bidding. Terms & Conditions apply. Starting Bid £50,000 This delightful one-bedroom retirement flat, available to cash purchasers aged 55 and over, offers an excellent opportunity to create a lovely home tailored to your own taste and style. The property...",
+    "keyFeatures": [
+      "NO ONWARD CHAIN",
+      "LARGE LOUNGE/KITCHEN",
+      "DOUBLE BEDROOM",
+      "SPACIOUS SHOWER ROOM",
+      "LARGE COMMUNAL LOUNGE",
+      "OVER 55'S ONLY"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/25788e231/88782549/25788e23163577c133043977639398ec.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/25788e231/88782549/25788e23163577c133043977639398ec.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f7a204b6a/88782549/f7a204b6a976982d3ebb4ac9fb1f0894.jpeg",
+      "https://media.rightmove.co.uk/property-photo/76d859b49/88782549/76d859b497e4b0e5171dd1c8bb73cb0d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5038fdd14/88782549/5038fdd1473983cb1fcd7b0e9d1a7ee3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/35d44d041/88782549/35d44d04127dbbd9a556fc527afe4528.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e9cd3a718/88782549/e9cd3a7186f48091a3e88534eec0acd3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a65604366/88782549/a6560436633c02f79229d19028c197d6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6144d6fc7/88782549/6144d6fc7a258158570f21c3351c2889.jpeg",
+      "https://media.rightmove.co.uk/property-photo/bf3b23df3/88782549/bf3b23df392bf4aabc6614d72137b56b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/66d8e370e/88782549/66d8e370e69e31eb0153b80bf536df1b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/ec21c475a/88782549/ec21c475aea0c431e81ba89684386e26.jpeg"
+    ],
+    "imageCount": 11,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-05-21T13:39:36Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T15:04:33Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Jukes & Co Estate Agents",
+      "branch": "South Norwood",
+      "branchId": 42215,
+      "phone": "020 3835 5432",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Jukes-and-Co-Estate-Agents/South-Norwood-42215.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "Being Sold via Secure Sale online bidding. Terms & Conditions apply. Starting Bid £50,000\n\nThis delightful one-bedroom retirement flat, available to cash purchasers aged 55 and over, offers an excellent opportunity to create a lovely home tailored to your own taste and style. The property benefits from a spacious kitchen/diner, a separate double bedroom and a modern-style shower room, while requiring some refurbishment to realise its full potential.\n\nSituated in the heart of South Norwood, the property enjoys a convenient and well-connected location popular with those seeking a friendly community atmosphere and excellent transport links. Norwood Junction Station provides fast and direct services into central London, with London Bridge reachable in as little as 12 minutes. The area is also well served by regular bus routes, making local travel simple and convenient.\n\nSouth Norwood offers a wide range of everyday amenities including supermarkets, cafés, restaurants, independent shops and healthcare facilities, together with nearby parks and green spaces such as South Norwood Country Park and the popular Lakes area. The High Street and surrounding roads provide an excellent selection of local shops and services, all within easy reach of the property.\n\nNOT SUITABLE FOR BUY TO LET",
+      "postcode": "SE25 4TZ",
+      "ukCountry": "England",
+      "councilTaxBand": null,
+      "councilTaxExempt": false,
+      "annualServiceCharge": 3135,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": 60,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "NO ONWARD CHAIN",
+        "LARGE LOUNGE/KITCHEN",
+        "DOUBLE BEDROOM",
+        "SPACIOUS SHOWER ROOM",
+        "LARGE COMMUNAL LOUNGE",
+        "OVER 55'S ONLY"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Norwood Junction Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "LONDON_OVERGROUND"
+          ],
+          "distanceMiles": 0.28
+        },
+        {
+          "name": "Harrington Rd Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.5
+        },
+        {
+          "name": "Birkbeck Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM"
+          ],
+          "distanceMiles": 0.69
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/25788e231/88782549/25788e23163577c133043977639398ec.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f7a204b6a/88782549/f7a204b6a976982d3ebb4ac9fb1f0894.jpeg",
+        "https://media.rightmove.co.uk/property-photo/76d859b49/88782549/76d859b497e4b0e5171dd1c8bb73cb0d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5038fdd14/88782549/5038fdd1473983cb1fcd7b0e9d1a7ee3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/35d44d041/88782549/35d44d04127dbbd9a556fc527afe4528.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e9cd3a718/88782549/e9cd3a7186f48091a3e88534eec0acd3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a65604366/88782549/a6560436633c02f79229d19028c197d6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6144d6fc7/88782549/6144d6fc7a258158570f21c3351c2889.jpeg",
+        "https://media.rightmove.co.uk/property-photo/bf3b23df3/88782549/bf3b23df392bf4aabc6614d72137b56b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/66d8e370e/88782549/66d8e370e69e31eb0153b80bf536df1b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/ec21c475a/88782549/ec21c475aea0c431e81ba89684386e26.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/2c87b62ed/88782549/2c87b62ed7adaebe593b596c9e739e9b.jpeg"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [
+        "https://media.rightmove.co.uk/property-brochure/834d45585/88782549/834d45585db870487ad88ace7b8248f8.pdf",
+        "https://www.vebra.com/details/property/34690596"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3835 5432"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 35000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96529110,
+    "url": "https://www.rightmove.co.uk/properties/96529110",
+    "channel": "buy",
+    "status": "available",
+    "price": 45000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£45,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 0,
+    "bathrooms": null,
+    "propertyType": "Land",
+    "propertyDescription": "Land for sale",
+    "displayAddress": "Land on the south east side of Parry Road, London, SE25 6LE",
+    "latitude": 51.39652,
+    "longitude": -0.08315,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Auction Sale - 26/01/2027 - To book viewings, view the legal pack and register to bid please refer to the full sales particulars on the Savills Auctions website A freehold parcel of land with plans drawn up for a one bedroom house.Development potential (subject to consents).Va...",
+    "keyFeatures": [
+      "A freehold parcel of land",
+      "Plans drawn up for a one bedroom house",
+      "Development potential (subject to consents)",
+      "Vacant"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/db5732d70/96529110/db5732d70052d6d323d54f09e76fa97f.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/db5732d70/96529110/db5732d70052d6d323d54f09e76fa97f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f01510c53/96529110/f01510c53b5c77e8cd8a2d07f624f34d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6c742852b/96529110/6c742852bc6fd90e54cc9cbb9aa96a7a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c954f645d/96529110/c954f645dfff6dc7b6e29998f209d8bb.jpeg"
+    ],
+    "imageCount": 4,
+    "floorplanCount": 0,
+    "firstListedAt": "2026-12-16T14:30:20Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T14:36:06Z",
+    "addedOrReduced": null,
+    "letAvailableDate": "2027-01-26T00:00:00Z",
+    "isNewHome": false,
+    "isAuction": true,
+    "isFeatured": false,
+    "agent": {
+      "name": "Savills Auctions",
+      "branch": "London",
+      "branchId": 80881,
+      "phone": "020 3909 6715",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Savills-Auctions/London-80881.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "StrapLine\nAuction Sale - 26/01/2027 - To book viewings, view the legal pack and register to bid please refer to the full sales particulars on the Savills Auctions website\nA freehold parcel of land with plans drawn up for a one bedroom house.\nDevelopment potential (subject to consents).\nVacant.\n\nDescription\nA freehold parcel of land with plans drawn up for a one bedroom house.\nDevelopment potential (subject to consents).\nPress Here for Video of potential scheme\nVacant.\n\nLocation\nThe land is situated on the south-east side of Parry Road in South Norwood, within the London Borough of Croydon. The surrounding area is predominantly residential, comprising a mix of terraced and semi-detached housing, with local shops, schools and amenities nearby. South Norwood town centre and its range of retail and leisure facilities are also within easy reach.\n\nTransport\nThe site benefits from good transport connections, with Norwood Junction Railway Station nearby, providing Southern, Thameslink and London Overground services towards Central London and surrounding areas. Local bus services also operate throughout South Norwood, providing connections to Croydon and neighbouring districts.\n\nTenancy\nVacant",
+      "postcode": "SE25 6LE",
+      "ukCountry": "England",
+      "councilTaxBand": null,
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "A freehold parcel of land",
+        "Plans drawn up for a one bedroom house",
+        "Development potential (subject to consents)",
+        "Vacant"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Norwood Junction Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "LONDON_OVERGROUND"
+          ],
+          "distanceMiles": 0.35
+        },
+        {
+          "name": "Selhurst Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.38
+        },
+        {
+          "name": "Thornton Heath Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.76
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/db5732d70/96529110/db5732d70052d6d323d54f09e76fa97f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f01510c53/96529110/f01510c53b5c77e8cd8a2d07f624f34d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6c742852b/96529110/6c742852bc6fd90e54cc9cbb9aa96a7a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c954f645d/96529110/c954f645dfff6dc7b6e29998f209d8bb.jpeg"
+      ],
+      "floorplanUrls": [],
+      "epcUrls": [],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3909 6715"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 45000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 89868756,
+    "url": "https://www.rightmove.co.uk/properties/89868756",
+    "channel": "buy",
+    "status": "available",
+    "price": 650000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£650,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "propertyType": "Semi-Detached",
+    "propertyDescription": "5 bedroom semi-detached house for sale",
+    "displayAddress": "Shirley Park Road, Croydon",
+    "latitude": 51.38132,
+    "longitude": -0.06151,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Stunning 1703 sqft 5 bedroom family home with double driveway in immaculate condition throughout.",
+    "keyFeatures": [
+      "5 Bedrooms",
+      "Double Driveway",
+      "Stunning Condition Throughout",
+      "Period Features",
+      "Potential to Further Extend",
+      "1703 sqft",
+      "Walk In Wardrobe",
+      "Oak Floors"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/463ec0581/89868756/463ec0581fdf2dda4d45b1a5327406ca.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/463ec0581/89868756/463ec0581fdf2dda4d45b1a5327406ca.jpeg",
+      "https://media.rightmove.co.uk/property-photo/dcccd2f43/89868756/dcccd2f4348ade38877b36a0e27f49b3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/118a2766d/89868756/118a2766d617e179a19798bb15d94005.jpeg",
+      "https://media.rightmove.co.uk/property-photo/36efc6bd7/89868756/36efc6bd7fb0ef6dfbfd0002b3dec11b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1f96b939a/89868756/1f96b939ae74cbd688259cf46c5183b8.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f8fa201cf/89868756/f8fa201cf9724c810258a591838abbc6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/72df29f7a/89868756/72df29f7abaeb717202fd5a913b3cd9a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/7f27caa28/89868756/7f27caa281bd944a6e05bb8e06821cef.jpeg",
+      "https://media.rightmove.co.uk/property-photo/62b8bda7a/89868756/62b8bda7a8c83587c10c623dd5f6f16b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6df62a191/89868756/6df62a1911389a8cda06cadd1bfc50f4.jpeg",
+      "https://media.rightmove.co.uk/property-photo/14c99149e/89868756/14c99149ed9d59a8e00e5920eb137f1a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/0e7d352af/89868756/0e7d352af8406dfbafb1e359282269f6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/284895ec4/89868756/284895ec418b9511a4da62ea17ac2fc0.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b831aa6a7/89868756/b831aa6a718f87569072acf6c0fae5bf.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d913e57bd/89868756/d913e57bdc0fd080ae586f49830cfb05.jpeg",
+      "https://media.rightmove.co.uk/property-photo/0681a1c2b/89868756/0681a1c2b80428a5ae67513a67779b86.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1b0d521dc/89868756/1b0d521dc9ceeb3e75fb0c82c4682715.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1dfe5610a/89868756/1dfe5610abee81444da542c94b556562.jpeg",
+      "https://media.rightmove.co.uk/property-photo/705f07b0c/89868756/705f07b0ca16e1f4a0f88bfb69418e1a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b36ab170c/89868756/b36ab170cb6e780aca5c38effe5e5e31.jpeg",
+      "https://media.rightmove.co.uk/property-photo/824d9c1bc/89868756/824d9c1bca577074dd3d4a863f5db927.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6037b6f65/89868756/6037b6f651ba8a18a4887abb8c235cff.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9ea9eb991/89868756/9ea9eb99198ea186de1934c8ad340030.jpeg",
+      "https://media.rightmove.co.uk/property-photo/413821d3b/89868756/413821d3b286e2108991bd0cb7dc54d8.jpeg"
+    ],
+    "imageCount": 24,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-06-18T13:23:58Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T12:23:45Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Barnard Marcus",
+      "branch": "Croydon",
+      "branchId": 1893,
+      "phone": "020 3835 3578",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Barnard-Marcus/Croydon-1893.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "SUMMARY\nStunning 1703 sqft 5 bedroom family home with double driveway in immaculate condition throughout.\n\nDESCRIPTION\nA beautifully presented five bedroom end of terrace home on sought after Shirley Park Road, offering generous proportions and a double driveway. The ground floor opens to a welcoming hallway with high ceilings, leading to a stunning, larger than average lounge featuring a fireplace, original period details and bespoke shutters.\n\nTo the rear, a bright and spacious open-plan kitchen/diner boasts sleek gloss white units, ample storage, breakfast bar, and a convenient utility/WC. Patio doors lead to a decked seating area, perfect for morning coffee, and a well maintained lawned garden with a useful shed.\n\nThe first floor comprises two impressive double bedrooms, including a principal with a walk-in wardrobe, plus a further generous single bedroom with bay window. A stylish family bathroom offers both a separate shower and full size bath. The second floor hosts a substantial loft conversion with two excellent double bedrooms, a modern shower room and ample eaves storage.\n\nIdeally located on a quiet residential road close to excellent schools and commuter links, this immaculate home is truly exceptional throughout.\n\nAgents note: Please note that an AML fee is chargeable to the buyer once an offer is accepted to cover the cost of carrying out the required identity and anti-money laundering checks. Once these checks have been completed, the fee cannot be refunded, even if the property purchase does not go ahead.\n\n1. MONEY LAUNDERING REGULATIONS: Intending purchasers will be asked to produce identification documentation at a later stage and we would ask for your co-operation in order that there will be no delay in agreeing the sale.\r\n2. General: While we endeavour to make our sales particulars fair, accurate and reliable, they are only a general guide to the property and, accordingly, if there is any point which is of particular importance to you, please contact the office and we will be pleased to check the position for you, especially if you are contemplating travelling some distance to view the property.\r\n3. The measurements indicated are supplied for guidance only and as such must be considered incorrect.\r\n4. Services: Please note we have not tested the services or any of the equipment or appliances in this property, accordingly we strongly advise prospective buyers to commission their own survey or service reports before finalising their offer to purchase.\r\n5. THESE PARTICULARS ARE ISSUED IN GOOD FAITH BUT DO NOT CONSTITUTE REPRESENTATIONS OF FACT OR FORM PART OF ANY OFFER OR CONTRACT. THE MATTERS REFERRED TO IN THESE PARTICULARS SHOULD BE INDEPENDENTLY VERIFIED BY PROSPECTIVE BUYERS OR TENANTS. NEITHER SEQUENCE (UK) LIMITED NOR ANY OF ITS EMPLOYEES OR AGENTS HAS ANY AUTHORITY TO MAKE OR GIVE ANY REPRESENTATION OR WARRANTY WHATEVER IN RELATION TO THIS PROPERTY.",
+      "postcode": "CR0 7EW",
+      "ukCountry": "England",
+      "councilTaxBand": "E",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "5 Bedrooms",
+        "Double Driveway",
+        "Stunning Condition Throughout",
+        "Period Features",
+        "Potential to Further Extend",
+        "1703 sqft",
+        "Walk In Wardrobe",
+        "Oak Floors"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Woodside Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.43
+        },
+        {
+          "name": "Blackhorse Lane Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.46
+        },
+        {
+          "name": "Addiscombe Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.52
+        }
+      ],
+      "features": {
+        "parking": [
+          "Driveway"
+        ],
+        "garden": [
+          "Back garden"
+        ],
+        "heating": [
+          "Gas central"
+        ],
+        "electricity": [
+          "Mains supply"
+        ],
+        "water": [
+          "Mains supply"
+        ],
+        "sewerage": [
+          "Mains supply"
+        ],
+        "broadband": [
+          "FTTP (fibre to the premises)"
+        ],
+        "accessibility": [
+          "Level access",
+          "No wheelchair access"
+        ]
+      },
+      "floodedInLastFiveYears": false,
+      "listedBuilding": false,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/463ec0581/89868756/463ec0581fdf2dda4d45b1a5327406ca.jpeg",
+        "https://media.rightmove.co.uk/property-photo/dcccd2f43/89868756/dcccd2f4348ade38877b36a0e27f49b3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/118a2766d/89868756/118a2766d617e179a19798bb15d94005.jpeg",
+        "https://media.rightmove.co.uk/property-photo/36efc6bd7/89868756/36efc6bd7fb0ef6dfbfd0002b3dec11b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1f96b939a/89868756/1f96b939ae74cbd688259cf46c5183b8.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f8fa201cf/89868756/f8fa201cf9724c810258a591838abbc6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/72df29f7a/89868756/72df29f7abaeb717202fd5a913b3cd9a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/7f27caa28/89868756/7f27caa281bd944a6e05bb8e06821cef.jpeg",
+        "https://media.rightmove.co.uk/property-photo/62b8bda7a/89868756/62b8bda7a8c83587c10c623dd5f6f16b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6df62a191/89868756/6df62a1911389a8cda06cadd1bfc50f4.jpeg",
+        "https://media.rightmove.co.uk/property-photo/14c99149e/89868756/14c99149ed9d59a8e00e5920eb137f1a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/0e7d352af/89868756/0e7d352af8406dfbafb1e359282269f6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/284895ec4/89868756/284895ec418b9511a4da62ea17ac2fc0.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b831aa6a7/89868756/b831aa6a718f87569072acf6c0fae5bf.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d913e57bd/89868756/d913e57bdc0fd080ae586f49830cfb05.jpeg",
+        "https://media.rightmove.co.uk/property-photo/0681a1c2b/89868756/0681a1c2b80428a5ae67513a67779b86.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1b0d521dc/89868756/1b0d521dc9ceeb3e75fb0c82c4682715.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1dfe5610a/89868756/1dfe5610abee81444da542c94b556562.jpeg",
+        "https://media.rightmove.co.uk/property-photo/705f07b0c/89868756/705f07b0ca16e1f4a0f88bfb69418e1a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b36ab170c/89868756/b36ab170cb6e780aca5c38effe5e5e31.jpeg",
+        "https://media.rightmove.co.uk/property-photo/824d9c1bc/89868756/824d9c1bca577074dd3d4a863f5db927.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6037b6f65/89868756/6037b6f651ba8a18a4887abb8c235cff.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9ea9eb991/89868756/9ea9eb99198ea186de1934c8ad340030.jpeg",
+        "https://media.rightmove.co.uk/property-photo/413821d3b/89868756/413821d3b286e2108991bd0cb7dc54d8.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/735c556f3/89868756/735c556f3d5868b69b05ba12a98e6761.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/acd0f8978/89868756/acd0f8978ddc142cec5b0dc9ab2b3ff7.gif"
+      ],
+      "brochureUrls": [
+        "https://media.rightmove.co.uk/property-brochure/1fa8fa3d0/89868756/1fa8fa3d05abf8af03aa3247d53304a5.pdf",
+        "https://www.barnardmarcus.co.uk/property/CRY113646"
+      ],
+      "virtualTourCount": 1,
+      "agentPhone": "020 3835 3578"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 650000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96520743,
+    "url": "https://www.rightmove.co.uk/properties/96520743",
+    "channel": "buy",
+    "status": "available",
+    "price": 600000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£600,000",
+    "priceQualifier": null,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "propertyType": "Semi-Detached",
+    "propertyDescription": "3 bedroom semi-detached house for sale",
+    "displayAddress": "7 Sloane Walk, Croydon",
+    "latitude": 51.362729,
+    "longitude": -0.064208,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": 1209,
+    "summary": "A beautifully appointed brand new three-bedroom semi-detached home, forming part of an exclusive development of just eight houses in the highly sought-after area of Shirley. From the moment you step inside, the exceptional quality and attention to detail are immediately evident. ...",
+    "keyFeatures": [
+      "Brand new home",
+      "Exclusive development of just eight homes",
+      "Principal suite with en-suite",
+      "Private garden",
+      "Driveway parking",
+      "Sought-after Shirley location"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/962468e92/96520743/962468e92d7ea71da41ad1f71ee4b358.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/962468e92/96520743/962468e92d7ea71da41ad1f71ee4b358.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c49ac5154/96520743/c49ac5154cd1a184bb1c1056706453fb.jpeg",
+      "https://media.rightmove.co.uk/property-photo/0cb650aaf/96520743/0cb650aaf718b4b98acdad3d03fab049.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3e7ca2eeb/96520743/3e7ca2eeb947cc1a5c492e996c179546.jpeg",
+      "https://media.rightmove.co.uk/property-photo/bb97a3073/96520743/bb97a3073680d132c4da0cfe27902f2e.jpeg",
+      "https://media.rightmove.co.uk/property-photo/23af9b11a/96520743/23af9b11ac6692cd143e019c0ddd0cc7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f4404d2a7/96520743/f4404d2a7e86f773d790108e3a370713.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d4fe00ed3/96520743/d4fe00ed3266ee8500244b17f99f086f.jpeg"
+    ],
+    "imageCount": 8,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T11:58:19Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T12:04:05Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": true,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Alan de Maid",
+      "branch": "West Wickham",
+      "branchId": 5076,
+      "phone": "020 3835 6181",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Alan-de-Maid/West-Wickham-5076.html"
+    },
+    "searchInput": "Croydon",
+    "scrapedAt": "2026-12-17T04:47:55.647Z",
+    "details": {
+      "description": "NOW FULLY COMPLETED AND READY FOR OCCUPATION\n\nA beautifully appointed brand new three-bedroom, halls-adjoining semi-detached home, forming part of an exclusive development of just eight houses in the highly sought-after area of Shirley.\n\nFrom the moment you step inside, the exceptional quality and attention to detail are immediately evident. The ground floor features a welcoming family living room to the front, while to the rear you'll find a superb open-plan kitchen/dining room fitted with a stylish range of contemporary units and integrated appliances. The dining area benefits from elegant double doors opening directly onto the private rear garden, creating the perfect space for both everyday living and entertaining.\n\nThe first floor offers two generous double bedrooms, served by a beautifully finished contemporary family bathroom. Occupying the entire second floor is the impressive principal bedroom suite, complete with fitted wardrobes and a luxurious en-suite shower room.\n\nOutside, the private rear garden provides an ideal setting for relaxation and family enjoyment, with the added convenience of a storage shed and side access. To the front, a paved driveway offers off-street parking. Combining modern design, quality craftsmanship, and practical living space, this is a home perfectly suited to contemporary family life.\n\nA range of local shops, cafés, and everyday amenities can be found along Wickham Road, while nearby Croydon town centre and Bromley provide an extensive selection of shopping, restaurants, leisure facilities, and entertainment options.\n\nFor outdoor enthusiasts, Addington Hills and Ashburton Park are both within easy reach, offering picturesque green spaces for walking, recreation, and family days out. The area is also well served by a variety of golf courses, sports clubs, and fitness facilities.\n\nEstablished in 1976, Matthew Homes Ltd has built an outstanding reputation for delivering high-quality homes in carefully selected locations. With over 40 years of experience, the company is renowned for creating thoughtfully designed developments that complement the character and surroundings of each individual site.\n\nLocal Authority: Croydon\nCouncil Tax: New Build, to be determined\n\nAgent's Note\nPlease be aware that an Anti-Money Laundering (AML) administration fee is payable by the purchaser upon acceptance of an offer. This fee covers the cost of the required identity verification and anti-money laundering checks and is non-refundable once the checks have been completed, regardless of whether the transaction proceeds to completion.\n\n*These photos are for information purposes only and may not represent a true likeness for the units being sold. They may have been digitally furnished and are not plot specific. All images are intended as a guide only.\n\nBrand new home\nExclusive development of just eight homes\nPrincipal suite with en-suite\nPrivate garden\nDriveway parking\nSought-after Shirley location",
+      "postcode": "CR0 7NN",
+      "ukCountry": "England",
+      "councilTaxBand": "TBC",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 496.28,
+      "sizeSqFt": 1209,
+      "keyFeatures": [
+        "Brand new home",
+        "Exclusive development of just eight homes",
+        "Principal suite with en-suite",
+        "Private garden",
+        "Driveway parking",
+        "Sought-after Shirley location"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Eden Park Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 2.5
+        },
+        {
+          "name": "Arena Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 2.01
+        },
+        {
+          "name": "Elmers End Station",
+          "types": [
+            "NATIONAL_TRAIN",
+            "TRAM"
+          ],
+          "distanceMiles": 2.5
+        }
+      ],
+      "features": {
+        "parking": [
+          "Yes"
+        ],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/962468e92/96520743/962468e92d7ea71da41ad1f71ee4b358.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c49ac5154/96520743/c49ac5154cd1a184bb1c1056706453fb.jpeg",
+        "https://media.rightmove.co.uk/property-photo/0cb650aaf/96520743/0cb650aaf718b4b98acdad3d03fab049.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3e7ca2eeb/96520743/3e7ca2eeb947cc1a5c492e996c179546.jpeg",
+        "https://media.rightmove.co.uk/property-photo/bb97a3073/96520743/bb97a3073680d132c4da0cfe27902f2e.jpeg",
+        "https://media.rightmove.co.uk/property-photo/23af9b11a/96520743/23af9b11ac6692cd143e019c0ddd0cc7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f4404d2a7/96520743/f4404d2a7e86f773d790108e3a370713.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d4fe00ed3/96520743/d4fe00ed3266ee8500244b17f99f086f.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/537e99962/96520743/537e99962846ed615dbd85c6a3fd79e6.jpeg"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "020 3835 6181"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 600000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96506454,
+    "url": "https://www.rightmove.co.uk/properties/96506454",
+    "channel": "buy",
+    "status": "available",
+    "price": 250000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£250,000",
+    "priceQualifier": "Guide Price",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "propertyType": "Terraced",
+    "propertyDescription": "3 bedroom terraced house for sale",
+    "displayAddress": "50 Dunkery Road, M22 0",
+    "latitude": 53.372792,
+    "longitude": -2.260135,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": 1016,
+    "summary": "A three bedroom home in Woodhouse Park with an open plan lounge and dining room, a large utility room with WC, two generous double bedrooms and a private lawned garden. No chain, off-road parking, and schools, the Metrolink, the hospital and the airport all close by.",
+    "keyFeatures": [
+      "Located in the heart of Woodhouse Park",
+      "A large utility room to the rear with a downstairs WC and space for a washer/ dryer",
+      "Walking distance to three local primary schools rated Good by Ofsted, with Manchester Enterprise Academy under a mile away",
+      "Two generously sized double bedrooms, plus a third bedroom",
+      "Robinswood Road Metrolink stop approximately six minutes' walk, with direct trams to Manchester Airport and the Manchester City Centre",
+      "Enclosed lawned garden that is not overlooked",
+      "Easy reach of Wythenshawe Hospital, Manchester Airport and Wythenshawe Civic Centre",
+      "Off-road parking",
+      "Access to bus routes and motorway links",
+      "Offered with no onward chain"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/223789107/96506454/223789107e4d9684842fbf8bcf512fe6.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/223789107/96506454/223789107e4d9684842fbf8bcf512fe6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/adeb667ef/96506454/adeb667ef807a4c80c55cc9c30a553cc.png",
+      "https://media.rightmove.co.uk/property-photo/58a2dc1c1/96506454/58a2dc1c10c4bcce6ade0b175e2406e2.jpeg",
+      "https://media.rightmove.co.uk/property-photo/72425d343/96506454/72425d3437aac6c0c08dda873638219c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/93367d816/96506454/93367d81645cdf5bb619b938d7db129b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/65c905e11/96506454/65c905e112ff9fa8e5fed5203b3550b7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d8579fae6/96506454/d8579fae600133547d2182b01115ec66.jpeg",
+      "https://media.rightmove.co.uk/property-photo/87950be04/96506454/87950be04f4ce94e433bb5d5074f0bed.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9631ca95c/96506454/9631ca95c43a267b67a82f620d275273.jpeg",
+      "https://media.rightmove.co.uk/property-photo/890be37fa/96506454/890be37fafd88c392f6ffc68391505ce.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e16a83184/96506454/e16a83184d2d3585558df6cd8c568ad9.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3c0caeff7/96506454/3c0caeff7405bd24c598d5d71be79a7d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5050834b9/96506454/5050834b9e3001fb2f73671e9102ca7c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/517e14ff3/96506454/517e14ff3709916a24dc76dbc81036a7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b7254ef94/96506454/b7254ef944ab5ca1803b7322eaf2e48c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f337e0180/96506454/f337e01800bfd2f7e3aa5ec2604ff45d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/fdf36ff33/96506454/fdf36ff33969195cbddfc361a76b0100.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6dd7b3042/96506454/6dd7b30427dc826bc9030eaaf68741d1.jpeg",
+      "https://media.rightmove.co.uk/property-photo/98b346d6f/96506454/98b346d6f6855ce42b34b3a69bafdbca.jpeg"
+    ],
+    "imageCount": 19,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-15T21:18:36Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-15T21:24:06Z",
+    "addedOrReduced": "Added on 15/12/2026",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": true,
+    "agent": {
+      "name": "WellingtonWise",
+      "branch": "St Ives",
+      "branchId": 14281,
+      "phone": "01480 271061",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/WellingtonWise/St-Ives-14281.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Number fifty is a three bedroom home on Dunkery Road, in the established neighbourhood of Woodhouse Park in South Manchester. It is offered with off-road parking and no onward chain. Access is through the porch, Inside, there's an open plan lounge and dining room, a great sized utility room with a downstairs WC, and two generous double bedrooms. Open the rear doors in the lounge, and outside you'll find an enclosed lawned garden.\n\nThe real pleasure though, is that everything is within reach. Local shops are on your doorstep, primary schools are a few minutes' walk away and the Metrolink is approximately a six minute walk from the front door. Wythenshawe Civic Centre, Wythenshawe Hospital and Manchester Airport are all close at hand.\n\nThe Home\n\nThe front door opens into the hallway, there is an open plan lounge and dining room with room for a sofa at one end and a family table at the other.\nThe kitchen leads on from the dining area or the hallway. Beyond it, to the rear, a large utility room takes care of the practical side of family life, with space for a washer/dryer and a downstairs WC. Having somewhere for the laundry, the coats and the muddy boots means the rest of the house stays as it should.\n\nUpstairs are two genuinely large double bedrooms, each with plenty of space for wardrobes and drawers as well as the bed. There's also a third, smaller bedroom with built in storage that would suit a child's room, nursery or home office; and the family bathroom with separate toilet. Underlay has been fitted to parts of the property ready for someone to put their own carpets in.\n\nGas central heating and wooden double glazing. EPC rating D.\n\nThe Garden\nThe garden behind the house is a real asset. It's a generous lawn and fully enclosed, so it feels completely private. It's a safe place for children and pets to play and somewhere to sit out on a summer evening. Access to a side ginnel via a gate.\n\nTo the front there is off-road parking with space for two cars.\n\nThe Area\n\nWoodhouse Park is a place where everyday life is close to hand.\nSchool runs can be a short walk rather than a drive. St Anthony's Catholic Primary is just a hundred yards or so from the door, and Ringway and The Willows primary schools, both also rated Good by Ofsted, are within 0.3 miles. Manchester Enterprise Academy, also rated Good, is under a mile away for the secondary years, with Saint Paul's Catholic High School a little further on.\n\nIf you drive, there are motorway links close by or you could leave the car at home altogether. Robinswood Road tram stop is a short walk away on the Metrolink Airport line, and the Peel Hall and Shadowmoss stops are also approximately within half a mile. There are trams one way to Manchester Airport and the other way into the City Centre. Manchester Airport and Wythenshawe Hospital are easily reached, which makes the house a natural fit for anyone working there. The area is also home to numerous business parks, so for many buyers work is only a short journey away.\nThere's a real sense of community here too. Woodhouse Park Lifestyle Centre on Portway is the hub of the neighbourhood, for everything else, Civic Centre is close by, and a convenience store just around the corner.\n\nUseful Information\nTenure: Freehold\nLocal Authority: Manchester City Council.\nFlood Risk: Government long term flood risk rated as very low\nCouncil Tax Band: A\nParking: Off-road parking on the driveway\nTenancy: Offered with no onward chain.\n\nServices\nWater: Mains\nDrainage: Mains\nElectricity: Mains\nHeating: Gas central heating, boiler and radiators.\nInternet and Connectivity: Good internet coverage outdoor and indoors as checked on Ofcom by EE, 02, Vodafone and Three. Ultrafast Broadband available Please check for more information.",
+      "postcode": "M22 0NR",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 246.06,
+      "sizeSqFt": 1016,
+      "keyFeatures": [
+        "Located in the heart of Woodhouse Park",
+        "A large utility room to the rear with a downstairs WC and space for a washer/ dryer",
+        "Walking distance to three local primary schools rated Good by Ofsted, with Manchester Enterprise Academy under a mile away",
+        "Two generously sized double bedrooms, plus a third bedroom",
+        "Robinswood Road Metrolink stop approximately six minutes' walk, with direct trams to Manchester Airport and the Manchester City Centre",
+        "Enclosed lawned garden that is not overlooked",
+        "Easy reach of Wythenshawe Hospital, Manchester Airport and Wythenshawe Civic Centre",
+        "Off-road parking",
+        "Access to bus routes and motorway links",
+        "Offered with no onward chain"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Manchester Airport Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.76
+        },
+        {
+          "name": "Crossacers Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.74
+        },
+        {
+          "name": "Heald Green Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1
+        }
+      ],
+      "features": {
+        "parking": [
+          "Off street"
+        ],
+        "garden": [
+          "Back garden"
+        ],
+        "heating": [
+          "Gas central"
+        ],
+        "electricity": [
+          "Mains supply"
+        ],
+        "water": [
+          "Mains supply"
+        ],
+        "sewerage": [
+          "Mains supply"
+        ],
+        "broadband": [
+          "FTTP (fibre to the premises)"
+        ],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": false,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/223789107/96506454/223789107e4d9684842fbf8bcf512fe6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/adeb667ef/96506454/adeb667ef807a4c80c55cc9c30a553cc.png",
+        "https://media.rightmove.co.uk/property-photo/58a2dc1c1/96506454/58a2dc1c10c4bcce6ade0b175e2406e2.jpeg",
+        "https://media.rightmove.co.uk/property-photo/72425d343/96506454/72425d3437aac6c0c08dda873638219c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/93367d816/96506454/93367d81645cdf5bb619b938d7db129b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/65c905e11/96506454/65c905e112ff9fa8e5fed5203b3550b7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d8579fae6/96506454/d8579fae600133547d2182b01115ec66.jpeg",
+        "https://media.rightmove.co.uk/property-photo/87950be04/96506454/87950be04f4ce94e433bb5d5074f0bed.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9631ca95c/96506454/9631ca95c43a267b67a82f620d275273.jpeg",
+        "https://media.rightmove.co.uk/property-photo/890be37fa/96506454/890be37fafd88c392f6ffc68391505ce.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e16a83184/96506454/e16a83184d2d3585558df6cd8c568ad9.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3c0caeff7/96506454/3c0caeff7405bd24c598d5d71be79a7d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5050834b9/96506454/5050834b9e3001fb2f73671e9102ca7c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/517e14ff3/96506454/517e14ff3709916a24dc76dbc81036a7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b7254ef94/96506454/b7254ef944ab5ca1803b7322eaf2e48c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f337e0180/96506454/f337e01800bfd2f7e3aa5ec2604ff45d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/fdf36ff33/96506454/fdf36ff33969195cbddfc361a76b0100.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6dd7b3042/96506454/6dd7b30427dc826bc9030eaaf68741d1.jpeg",
+        "https://media.rightmove.co.uk/property-photo/98b346d6f/96506454/98b346d6f6855ce42b34b3a69bafdbca.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/1f76a6550/96506454/1f76a6550a20e06d03753fa351647b97.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/6cbf2a79c/96506454/6cbf2a79cf21af3c5dbc59e5c2b8c24c.png"
+      ],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "01480 271061"
+    },
+    "detailsStatus": "ok",
+    "change": "new",
+    "previousPrice": null,
+    "previousStatus": null
+  },
+  {
+    "id": 96540930,
+    "url": "https://www.rightmove.co.uk/properties/96540930",
+    "channel": "buy",
+    "status": "available",
+    "price": 125000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£125,000",
+    "priceQualifier": "Offers Over",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "propertyType": "Apartment",
+    "propertyDescription": "2 bedroom apartment for sale",
+    "displayAddress": "Eccles New Road, Salford, M5",
+    "latitude": 53.480498,
+    "longitude": -2.291563,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "*INVESTMENT PROPERTY FOR SALE* *ESTIMATED RENT £1,100 P/M* *10% YIELD* *NEAR LOCAL TRANSPORT LINKS* *551 SQFT* POTENTIAL 54% GROWTH OVER 5 YEARS Philip James are pleased to offer this excellent investment opportunity in Manchester! Are you looking for a buy-to-let...",
+    "keyFeatures": [
+      "***INVESTMENT OPPORTUNITY***",
+      "Vacant Possession with potential rental income of £1,100 per month (£13,200 annually)",
+      "Attractive gross rental yield of approximately 10.5%",
+      "Projected five-year investment return of up to 54%, subject to the assumptions used",
+      "Two-bedroom one bathroom apartment approximately 551 sq ft",
+      "Conveniently located on the first floor with shared communal garden",
+      "Close to Media City (Major Redevelopment)",
+      "Great local and nation-wide transport links",
+      "Parking Space (1)",
+      "Service charge of £1,705 per annum"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/2a120c341/96540930/2a120c341f3fe35e6e76230dbac658d0.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/2a120c341/96540930/2a120c341f3fe35e6e76230dbac658d0.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f52f7788c/96540930/f52f7788c0d01336de34a6e8039308c5.jpeg",
+      "https://media.rightmove.co.uk/property-photo/22ac8b3cf/96540930/22ac8b3cf5f00b5fcbc067c0e8693b3c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/305631144/96540930/305631144b88fe71e8f776d6f855659d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/cf228bf75/96540930/cf228bf751d0e3be555c622d5dbc379f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6c674b9a9/96540930/6c674b9a900b0445cc093ed1ffa640d8.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e8318180b/96540930/e8318180b271ded33f46d0c4e776bbc0.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c92bab18c/96540930/c92bab18c8ff855fb25f5ded1cc47cdd.jpeg",
+      "https://media.rightmove.co.uk/property-photo/358b4ac35/96540930/358b4ac35a695886ae0eaed579294c17.jpeg",
+      "https://media.rightmove.co.uk/property-photo/903c071c0/96540930/903c071c08859721b12d567d636a2b0f.jpeg"
+    ],
+    "imageCount": 10,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-17T00:42:42Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-17T00:48:06Z",
+    "addedOrReduced": "Added today",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Philip James Manchester",
+      "branch": "Manchester",
+      "branchId": 60260,
+      "phone": "0161 524 6259",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Philip-James-Manchester/Manchester-60260.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "*INVESTMENT PROPERTY FOR SALE*\n*ESTIMATED RENT £1,100 P/M* *10% YIELD* *NEAR LOCAL TRANSPORT LINKS* *551 SQFT* POTENTIAL 54% GROWTH OVER 5 YEARS\n\nPhilip James are pleased to offer this excellent investment opportunity in Manchester!\n\nAre you looking for a buy-to-let investment property in Greater Manchester with attractive rental potential?\n\nThis ground floor apartment located within walking distance of Salfords latest regernation project, Media City is well suituated to attract high demand from renters, in particular young professionals\n\nWhat Rental Income Does This Investment Property Generate?\n\nBased on the potential monthly rental income of £1100 per month, this property has the potential to generate approximately £13,200 in annual gross rental income.\n\nAt the advertised purchase price of £125,000, this represents an estimated gross rental yield of 10.5%, before accounting for management fees, maintenance, insurance, periods without tenants and other associated costs.\n\nWhy Consider Greater Manchester for Property Investment?\n\nGreater Manchester is a fantastic investment opportunity thanks to its strong economic growth, major regeneration projects, excellent transport links and growing population. With significant investment in infrastructure, business and housing, the region offers strong potential for capital growth, rental demand and long-term returns.\n\nIs This Property Suitable for Buy-to-Let Investors?\n\nYes, Apartments offer a relatively affordable entry point into the property market, with strong demand from young professionals, couples. Kielder Square benefits from its proximity to Manchester city centre, MediaCityUK and excellent transport links, helping attract a consistent tenant pool. The area's ongoing regeneration and employment opportunities also provide potential for strong rental demand, attractive yields and long-term capital growth.\n\n\rPhilip James are pleased to offer this excellent investment opportunity in Manchester!\n\nAre you looking for a buy-to-let investment property in Greater Manchester with attractive rental potential?\n\nThis ground floor apartment located within walking distance of Salfords latest regernation project, Media City is well suituated to attract high demand from renters, in particular young professionals\n\nWhat Rental Income Does This Investment Property Generate?\n\nBased on the potential monthly rental income of £1100 per month, this property has the potential to generate approximately £13,200 in annual gross rental income.\n\nAt the advertised purchase price of £125,000, this represents an estimated gross rental yield of 10.5%, before accounting for management fees, maintenance, insurance, periods without tenants and other associated costs.\n\nWhy Consider Greater Manchester for Property Investment?\n\nGreater Manchester is a fantastic investment opportunity thanks to its strong economic growth, major regeneration projects, excellent transport links and growing population. With significant investment in infrastructure, business and housing, the region offers strong potential for capital growth, rental demand and long-term returns.\n\nIs This Property Suitable for Buy-to-Let Investors?\n\nYes, Apartments offer a relatively affordable entry point into the property market, with strong demand from young professionals, couples. Kielder Square benefits from its proximity to Manchester city centre, MediaCityUK and excellent transport links, helping attract a consistent tenant pool. The area's ongoing regeneration and employment opportunities also provide potential for strong rental demand, attractive yields and long-term capital growth.",
+      "postcode": "M5 4UL",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": 1705,
+      "annualGroundRent": 290,
+      "leaseYearsRemaining": 120,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "***INVESTMENT OPPORTUNITY***",
+        "Vacant Possession with potential rental income of £1,100 per month (£13,200 annually)",
+        "Attractive gross rental yield of approximately 10.5%",
+        "Projected five-year investment return of up to 54%, subject to the assumptions used",
+        "Two-bedroom one bathroom apartment approximately 551 sq ft",
+        "Conveniently located on the first floor with shared communal garden",
+        "Close to Media City (Major Redevelopment)",
+        "Great local and nation-wide transport links",
+        "Parking Space (1)",
+        "Service charge of £1,705 per annum"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Langworthy Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.2
+        },
+        {
+          "name": "Broadway Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.42
+        },
+        {
+          "name": "Harbour City Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.45
+        }
+      ],
+      "features": {
+        "parking": [
+          "Yes"
+        ],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/2a120c341/96540930/2a120c341f3fe35e6e76230dbac658d0.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f52f7788c/96540930/f52f7788c0d01336de34a6e8039308c5.jpeg",
+        "https://media.rightmove.co.uk/property-photo/22ac8b3cf/96540930/22ac8b3cf5f00b5fcbc067c0e8693b3c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/305631144/96540930/305631144b88fe71e8f776d6f855659d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/cf228bf75/96540930/cf228bf751d0e3be555c622d5dbc379f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6c674b9a9/96540930/6c674b9a900b0445cc093ed1ffa640d8.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e8318180b/96540930/e8318180b271ded33f46d0c4e776bbc0.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c92bab18c/96540930/c92bab18c8ff855fb25f5ded1cc47cdd.jpeg",
+        "https://media.rightmove.co.uk/property-photo/358b4ac35/96540930/358b4ac35a695886ae0eaed579294c17.jpeg",
+        "https://media.rightmove.co.uk/property-photo/903c071c0/96540930/903c071c08859721b12d567d636a2b0f.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/3208450b4/96540930/3208450b4723ff2457e36d0cb5dae853.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/db6296252/96540930/db62962525dfddf0bf8b9dc8d3ef6d4f.png"
+      ],
+      "brochureUrls": [],
+      "virtualTourCount": 1,
+      "agentPhone": "0161 524 6259"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 125000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96540393,
+    "url": "https://www.rightmove.co.uk/properties/96540393",
+    "channel": "buy",
+    "status": "available",
+    "price": 340000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£340,000",
+    "priceQualifier": "Offers in Excess of",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "propertyType": "Terraced",
+    "propertyDescription": "3 bedroom terraced house for sale",
+    "displayAddress": "Lower Brook Lane, Worsley, Manchester, Greater Manchester, M28",
+    "latitude": 53.497473,
+    "longitude": -2.376242,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Three-Bedroom Modern Terraced Property – Lower Brook Lane, Worsley Freehold | Chain Free Situated in the popular area of Worsley, this well-presented three-bedroom modern terraced property offers spacious and versatile accommodation arranged over three floors, making it an e...",
+    "keyFeatures": [
+      "3 Bedrooms",
+      "Lounge",
+      "Kitchen/Diner",
+      "Shower Room",
+      "Study",
+      "Ensuite Bathroom"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/8c28ef91b/96540393/8c28ef91bb1b5310328c2859f41b03e3.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/8c28ef91b/96540393/8c28ef91bb1b5310328c2859f41b03e3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2cfd874c1/96540393/2cfd874c1fdeaac469c2f74f58f118bd.jpeg",
+      "https://media.rightmove.co.uk/property-photo/8ea99b754/96540393/8ea99b7541d20a48e9c43769e2e840fe.jpeg",
+      "https://media.rightmove.co.uk/property-photo/869570b7e/96540393/869570b7e05c8e2b1b016b00895da618.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a700e35ec/96540393/a700e35ec6b3d6b5f55509ce6e120390.jpeg",
+      "https://media.rightmove.co.uk/property-photo/07fb73c5f/96540393/07fb73c5fdfd998427dd23365f5f49d5.jpeg",
+      "https://media.rightmove.co.uk/property-photo/4d71a0cd7/96540393/4d71a0cd72f4070a271ad3620cd7ebcc.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6bec2a733/96540393/6bec2a733e1cba810f1dbef8a604c870.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9a9e584ae/96540393/9a9e584aefcc27737672829f8c315b81.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9a23d5142/96540393/9a23d51422b574c088fbc02c27724f30.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f94f3f35d/96540393/f94f3f35d605d4edd9ea8758132399a6.jpeg",
+      "https://media.rightmove.co.uk/property-photo/4e0fdf6bf/96540393/4e0fdf6bfee3d4b9af7f89e07f37ac74.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5ea7739f9/96540393/5ea7739f9bcddf39eeef6603ec2eef79.jpeg",
+      "https://media.rightmove.co.uk/property-photo/fa9b4a983/96540393/fa9b4a9833576a4f89e378975b8147ff.jpeg",
+      "https://media.rightmove.co.uk/property-photo/dfb1f2fbc/96540393/dfb1f2fbc2691845214ae456c2d428fc.jpeg"
+    ],
+    "imageCount": 15,
+    "floorplanCount": 3,
+    "firstListedAt": "2026-12-16T22:20:50Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T22:26:02Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "British Homesellers",
+      "branch": "National",
+      "branchId": 103727,
+      "phone": "01727 222221",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/British-Homesellers/National-103727.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Three-Bedroom Modern Terraced Property – Lower Brook Lane, Worsley\nFreehold | Chain Free\n\nSituated in the popular area of Worsley, this well-presented three-bedroom modern terraced property offers spacious and versatile accommodation arranged over three floors, making it an excellent choice for families, first-time buyers or those looking for additional living and working space.\n\nThe property welcomes you through an entrance hall leading into a good-sized lounge, providing a comfortable and inviting space to relax. To the rear is a spacious kitchen, offering ample room for cooking and dining, which leads through to a good-sized conservatory. The conservatory provides an additional reception area, ideal for entertaining or enjoying views of the garden, with direct access onto the rear garden.\n\nThe first floor offers two well-proportioned bedrooms, including a double second bedroom, a further good-sized third bedroom, a main bedroom and a separate study room, providing excellent flexibility for home working or additional storage.\n\nOccupying the second floor is an impressive large master bedroom, offering a generous amount of space and benefiting from its own ensuite bathroom. The property also features a main bathroom, with both bathrooms having been renovated approximately five years ago.\n\nExternally, the property benefits from a nice-sized rear garden, featuring a patio area providing an ideal space for outdoor dining, entertaining and relaxation. Further benefits include two allocated off-street parking spaces conveniently situated opposite the property.\n\nLocal Area\n\nWorsley is a highly regarded residential area of Greater Manchester, known for its attractive surroundings, village atmosphere and excellent range of local amenities. The area offers a variety of shops, cafés, restaurants and traditional pubs, alongside nearby supermarkets and everyday conveniences. There are also several well-regarded schools in the surrounding area, making it a popular choice for families. For those who enjoy outdoor activities, Worsley is particularly appealing, with beautiful canal-side walks, green spaces and the picturesque surroundings of Worsley Village. The area also benefits from convenient transport links, providing access to Manchester city centre and the wider motorway network, including the M60 and M62.\n\nOverall, this chain-free freehold property offers spacious accommodation across three floors, a versatile layout, an ensuite master bedroom, conservatory, rear garden and two allocated parking spaces, all within the desirable area of Worsley.\n\nBuyer Processing Fee:\nOnce an offer is accepted, a buyer processing fee of £250 is payable before we begin processing the purchase. This contributes towards the administration involved in progressing the purchase and arranging the buyer identity verification checks required under UK Anti-Money Laundering Regulations, which are carried out by our independent third-party provider.\n\nExclusivity Fee:\nYou can secure the purchase by paying an exclusivity fee of £2,000. This grants the buyer exclusive rights to proceed with the purchase for the duration of the conveyancing process, during which time the seller agrees to remove the property from the market and not negotiate with other parties.\n\nThe £2,000 Exclusivity Fee is returned to the buyer upon successful completion of the purchase. It is also refundable in certain circumstances where the purchase cannot reasonably proceed. The Exclusivity Fee Agreement sets out the full terms, including when the fee may be refunded or retained. It does not constitute an exchange of contracts.\n\nThis arrangement provides buyers with reassurance that the property is secured exclusively for them, reducing the risk of gazumping and unnecessary aborted costs.\n\n\r\rDisclaimer\n\rThe particulars are set out as a general outline only for the guidance of intended purchasers and do not constitute, any part of a contract. Nothing in these particulars shall be deemed to be a statement that the property is in good structural condition or otherwise nor that any of the services, appliances, equipment or facilities are in good working order. Purchasers should satisfy themselves of this prior to purchasing. The photograph(s) depict only certain parts of the property. It should not be assumed that any contents/furniture etc. photographed are included in the sale. It should not be assumed that the property remains as displayed in the photograph(s). No assumption should be made with regard to parts of the property that have not been photographed. Any areas, measurements, aspects or distances referred to are given as a GUIDE ONLY and are NOT precise. If such details are fundamental to a purchase, purchasers must rely on their own enquiries. Descriptions of the property are subjective and are used in good faith as an opinion and NOT as a statement of fact. Please make further inquiries to ensure that our descriptions are likely to match any expectations you may have.",
+      "postcode": "M28 2LL",
+      "ukCountry": "England",
+      "councilTaxBand": "TBC",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "3 Bedrooms",
+        "Lounge",
+        "Kitchen/Diner",
+        "Shower Room",
+        "Study",
+        "Ensuite Bathroom"
+      ],
+      "rooms": [
+        {
+          "name": "Lounge",
+          "dimensions": "4.9m x 4.8m",
+          "description": null
+        },
+        {
+          "name": "Kitchen/Diner",
+          "dimensions": "4.8m x 2.9m",
+          "description": null
+        },
+        {
+          "name": "Bedroom Two",
+          "dimensions": "4.8m x 2.9m",
+          "description": null
+        },
+        {
+          "name": "Bedroom Three",
+          "dimensions": "2.9m x 2.8m",
+          "description": null
+        },
+        {
+          "name": "Shower Room",
+          "dimensions": "2m x 1.9m",
+          "description": null
+        },
+        {
+          "name": "Study",
+          "dimensions": "2.9m x 2m",
+          "description": null
+        },
+        {
+          "name": "Bedroom One",
+          "dimensions": "6.1m x 4.8m",
+          "description": null
+        },
+        {
+          "name": "Ensuite Bathroom",
+          "dimensions": "2.29m x 1.8m",
+          "description": null
+        }
+      ],
+      "nearestStations": [
+        {
+          "name": "Patricroft Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.17
+        },
+        {
+          "name": "Moorside Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.62
+        },
+        {
+          "name": "Walkden Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.74
+        }
+      ],
+      "features": {
+        "parking": [
+          "Allocated"
+        ],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/8c28ef91b/96540393/8c28ef91bb1b5310328c2859f41b03e3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2cfd874c1/96540393/2cfd874c1fdeaac469c2f74f58f118bd.jpeg",
+        "https://media.rightmove.co.uk/property-photo/8ea99b754/96540393/8ea99b7541d20a48e9c43769e2e840fe.jpeg",
+        "https://media.rightmove.co.uk/property-photo/869570b7e/96540393/869570b7e05c8e2b1b016b00895da618.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a700e35ec/96540393/a700e35ec6b3d6b5f55509ce6e120390.jpeg",
+        "https://media.rightmove.co.uk/property-photo/07fb73c5f/96540393/07fb73c5fdfd998427dd23365f5f49d5.jpeg",
+        "https://media.rightmove.co.uk/property-photo/4d71a0cd7/96540393/4d71a0cd72f4070a271ad3620cd7ebcc.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6bec2a733/96540393/6bec2a733e1cba810f1dbef8a604c870.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9a9e584ae/96540393/9a9e584aefcc27737672829f8c315b81.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9a23d5142/96540393/9a23d51422b574c088fbc02c27724f30.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f94f3f35d/96540393/f94f3f35d605d4edd9ea8758132399a6.jpeg",
+        "https://media.rightmove.co.uk/property-photo/4e0fdf6bf/96540393/4e0fdf6bfee3d4b9af7f89e07f37ac74.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5ea7739f9/96540393/5ea7739f9bcddf39eeef6603ec2eef79.jpeg",
+        "https://media.rightmove.co.uk/property-photo/fa9b4a983/96540393/fa9b4a9833576a4f89e378975b8147ff.jpeg",
+        "https://media.rightmove.co.uk/property-photo/dfb1f2fbc/96540393/dfb1f2fbc2691845214ae456c2d428fc.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/fbd08eab8/96540393/fbd08eab89ae0d7d2339d1422b65fb60.jpeg",
+        "https://media.rightmove.co.uk/property-floorplan/114111d32/96540393/114111d32d74d2d054e14366a8625e5a.jpeg",
+        "https://media.rightmove.co.uk/property-floorplan/7fa4827af/96540393/7fa4827afa89d8739f9d4d3a587314f6.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/e2b5e01f7/96540393/e2b5e01f745f292c0970726d1c74a147.png"
+      ],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "01727 222221"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 340000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96539661,
+    "url": "https://www.rightmove.co.uk/properties/96539661",
+    "channel": "buy",
+    "status": "available",
+    "price": 225000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£225,000",
+    "priceQualifier": "Offers Over",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "propertyType": "Terraced",
+    "propertyDescription": "3 bedroom terraced house for sale",
+    "displayAddress": "Sale Road, Northern Moor",
+    "latitude": 53.414597,
+    "longitude": -2.286492,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": 880,
+    "summary": "Offered chain-free just 70 steps from Northern Moor Metrolink, this well-proportioned three-bedroom home on Sale Road features a bright open-plan living and dining room, fitted kitchen, modern shower room with separate WC, and an enclosed rear garden.",
+    "keyFeatures": [
+      "Metro-Link Tram Stop 2 Min Walk",
+      "Gas Combi Boiler 3 Years Old",
+      "Enclosed Spacious Garden",
+      "Chain-Free"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/d3f25e0bb/96539661/d3f25e0bb5efea59ab3b45b3a61e7e7e.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/d3f25e0bb/96539661/d3f25e0bb5efea59ab3b45b3a61e7e7e.jpeg",
+      "https://media.rightmove.co.uk/property-photo/75a72232d/96539661/75a72232dc7a4cfaffc79d16effc513b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5b7f85908/96539661/5b7f8590881a2a49ac0ee0a4f342197a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2265eeb78/96539661/2265eeb787ca6c8fadb64d59742ac4f0.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1c4ff8b04/96539661/1c4ff8b0436edfb2f7b16ca44bdef530.jpeg",
+      "https://media.rightmove.co.uk/property-photo/70465230c/96539661/70465230c50be7bfa3b34162fc6c94ef.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a1bf8b90d/96539661/a1bf8b90dcf65e96541b25394d762dba.jpeg",
+      "https://media.rightmove.co.uk/property-photo/86397493e/96539661/86397493e7e925f3922da3b5fb22d59f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/29eabed60/96539661/29eabed6064372a7ded15259162d578a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f884cdebf/96539661/f884cdebf494f49df57a25b99880e101.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1eb56de73/96539661/1eb56de73f08d71eff1229555b94dcab.jpeg"
+    ],
+    "imageCount": 11,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T19:54:16Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T20:00:02Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "EweMove",
+      "branch": "Covering North West England",
+      "branchId": 199958,
+      "phone": "01274 015949",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/EweMove/Covering-North-West-England-199958.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Chain-Free Three-Bedroom Home Just 70 Steps from Northern Moor Metrolink!\nIf you have been searching for a well-proportioned, welcoming home in a super convenient spot, look no further than this fantastic property on Sale Road in Northern Moor. Offered with no onward chain for a smooth and straightforward move, this home sits just 70 steps from the Northern Moor tram stop, putting Manchester city centre, Didsbury, Sale, and Manchester Airport effortlessly within reach.\n Step inside through the inviting entrance hallway, which leads into a bright, generous open-plan living and dining room stretching nearly twenty feet in length. A bow window to the front floods the lounge area with natural light, centred around a classic timber-surround fireplace, while the dining space to the rear comfortably accommodates a family dining table and features a handy serving hatch straight through to the kitchen.\n The fitted kitchen is practical and well laid out, offering plenty of wood-effect cabinetry, ample worktop space, a freestanding cooker, and room for laundry appliances, with a rear door opening out to a small vestibule, a useful brick-built store room, and the garden beyond.\n Upstairs, the first-floor landing leads to three bedrooms. The main bedroom to the front is a spacious double, while the second bedroom is another comfortable double overlooking the rear garden. The third bedroom makes an ideal single room, nursery, or quiet home office. Completing the first floor is a modern, fully tiled shower room featuring a walk-in shower enclosure and wash basin, conveniently paired with a separate adjacent WC.\n Outside, the property enjoys a low-maintenance, gated gravelled frontage alongside a shared ginnel providing easy access to the back. To the rear sits a generous, enclosed lawned garden with a paved patio area — perfect for summer barbecues, relaxing in the sunshine, or letting children and pets play safely.\n Homes in this location — especially chain-free ones right on the doorstep of the Metrolink — never stay on the market for long. Contact Pete and Samantha at EweMove Sale 24/7",
+      "postcode": "M23 0EQ",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": 255.68,
+      "sizeSqFt": 880,
+      "keyFeatures": [
+        "Metro-Link Tram Stop 2 Min Walk",
+        "Gas Combi Boiler 3 Years Old",
+        "Enclosed Spacious Garden",
+        "Chain-Free"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Northern Moor",
+          "types": [
+            "LIGHT_RAILWAY"
+          ],
+          "distanceMiles": 0.07
+        },
+        {
+          "name": "Wythenshawe Park",
+          "types": [
+            "LIGHT_RAILWAY"
+          ],
+          "distanceMiles": 0.61
+        },
+        {
+          "name": "Sale Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 1.36
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/d3f25e0bb/96539661/d3f25e0bb5efea59ab3b45b3a61e7e7e.jpeg",
+        "https://media.rightmove.co.uk/property-photo/75a72232d/96539661/75a72232dc7a4cfaffc79d16effc513b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5b7f85908/96539661/5b7f8590881a2a49ac0ee0a4f342197a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2265eeb78/96539661/2265eeb787ca6c8fadb64d59742ac4f0.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1c4ff8b04/96539661/1c4ff8b0436edfb2f7b16ca44bdef530.jpeg",
+        "https://media.rightmove.co.uk/property-photo/70465230c/96539661/70465230c50be7bfa3b34162fc6c94ef.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a1bf8b90d/96539661/a1bf8b90dcf65e96541b25394d762dba.jpeg",
+        "https://media.rightmove.co.uk/property-photo/86397493e/96539661/86397493e7e925f3922da3b5fb22d59f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/29eabed60/96539661/29eabed6064372a7ded15259162d578a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f884cdebf/96539661/f884cdebf494f49df57a25b99880e101.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1eb56de73/96539661/1eb56de73f08d71eff1229555b94dcab.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/0030bc158/96539661/0030bc1589e6f14afa1e4ff115033fdc.png"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [],
+      "virtualTourCount": 2,
+      "agentPhone": "01274 015949"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 225000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96539436,
+    "url": "https://www.rightmove.co.uk/properties/96539436",
+    "channel": "buy",
+    "status": "available",
+    "price": 220000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£220,000",
+    "priceQualifier": null,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "propertyType": "End of Terrace",
+    "propertyDescription": "3 bedroom end of terrace house for sale",
+    "displayAddress": "Culcheth Lane, Manchester, Greater Manchester, M40",
+    "latitude": 53.493453,
+    "longitude": -2.173729,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": 748,
+    "summary": "A well-presented three-bedroom end-terraced townhouse featuring off-road parking, a garage and a good-sized paved rear garden, making it an ideal home. EPC TBD",
+    "keyFeatures": [
+      "3 MILES FROM MANCHESTER CITY CENTRE",
+      "OFF STREET PARKING",
+      "DRIVEWAY",
+      "GARRAGE",
+      "LOW MAINTENENCE GARDEN",
+      "GROUND RENT £6 PAID TWICE PA.",
+      "LEASEHOLD 941 YEARS REMAIN",
+      "COUNCIL TAX BAND B | EPC TBD"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/734af1f8f/96539436/734af1f8f64b10cb3f28715e24540d84.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/734af1f8f/96539436/734af1f8f64b10cb3f28715e24540d84.jpeg",
+      "https://media.rightmove.co.uk/property-photo/621ae5168/96539436/621ae51686d51859271e2889ffd21343.jpeg",
+      "https://media.rightmove.co.uk/property-photo/603d5d8b6/96539436/603d5d8b6030ddbc8c8bb6d414379f0e.jpeg",
+      "https://media.rightmove.co.uk/property-photo/706f0b110/96539436/706f0b110de6d53dd5090869a3991049.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3079293a2/96539436/3079293a236eecd366bcee02eb9b5ab8.jpeg",
+      "https://media.rightmove.co.uk/property-photo/91aa48ce1/96539436/91aa48ce1b1af86a8548ef5c202d2a1a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f02162817/96539436/f02162817e03a8821bc23f79d55a8b6d.jpeg",
+      "https://media.rightmove.co.uk/property-photo/8f37decfa/96539436/8f37decfaf764bdb17f8154e267da210.jpeg",
+      "https://media.rightmove.co.uk/property-photo/bc9cdb539/96539436/bc9cdb539980380136083e799b8d6357.jpeg",
+      "https://media.rightmove.co.uk/property-photo/56e608a40/96539436/56e608a40867877437e31841f461247a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/1ae607e01/96539436/1ae607e01fd5c881c2853f60004d8859.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d40b80ffb/96539436/d40b80ffbebc5424ef5064470739be57.jpeg",
+      "https://media.rightmove.co.uk/property-photo/395881dde/96539436/395881dde10a360816254099e6057175.jpeg",
+      "https://media.rightmove.co.uk/property-photo/51a49fe95/96539436/51a49fe95ae489b5d2f9099d6964a346.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b4827957b/96539436/b4827957b76946a2fe8faa5f686e26d1.jpeg",
+      "https://media.rightmove.co.uk/property-photo/4b8a1886e/96539436/4b8a1886e8c1497d055d2fbe6b7efbfe.jpeg"
+    ],
+    "imageCount": 16,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T19:09:05Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T19:15:05Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Ryder & Dutton",
+      "branch": "Chadderton",
+      "branchId": 56983,
+      "phone": "0161 524 3010",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Ryder-and-Dutton/Chadderton-56983.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "A well-presented three-bedroom end-terraced townhouse featuring off-road parking, a garage and a good-sized paved rear garden, making it an ideal home. EPC TBD\n\nSituated on Culcheth Lane in the popular M40 area, this attractive three-bedroom end-terraced townhouse offers well-proportioned accommodation throughout, making it an excellent choice for first-time buyers, growing families or buy-to-let investors.\n\nThe property offers a practical layout with spacious living accommodation, three bedrooms, off-road parking, a garage and a good-sized rear garden.\n\nUpon entering the property, you are welcomed into a useful entrance porch, providing a handy space for coats and shoes before leading through into the main living accommodation. The living room offers a comfortable and inviting space, with plenty of room for a range of furnishings, making it ideal for relaxing with family or entertaining guests.\n\nPositioned to the rear of the property is the kitchen, offering a functional space with access towards the rear garden. The layout provides a natural flow between the living areas and outdoor space, making it well suited to everyday family living.\n\nTo the first floor, the landing provides access to three bedrooms and the family bathroom. The property benefits from three bedrooms, offering flexibility for family accommodation, a guest bedroom or a home office depending on individual requirements. The family bathroom completes the first-floor accommodation.\n\nThroughout, the property is decorated in neutral tones, creating a light and versatile feel. This provides a blank canvas for prospective purchasers to personalise and make the property their own.\n\nExternally, the property continues to impress. To the front, there is the added benefit of off-road parking together with a garage, providing valuable additional storage or secure parking. As an end-terraced property, it also benefits from its position within the row.\n\nTo the rear is a good-sized, paved garden, offering a low-maintenance outdoor space with plenty of room for garden furniture, outdoor seating and entertaining during the warmer months.\n\nAnti-Money Laundering (AML) Checks - As part of making an offer, we’re required by law to complete Anti-Money Laundering (AML) checks to confirm the identity of all purchasers. To cover the cost of this process, a fee of £60 inc VAT per buyer is payable when your offer is accepted. This is a standard requirement for all buyers and helps us ensure your offer can be progressed as quickly and smoothly as possible.",
+      "postcode": "M40 1WB",
+      "ukCountry": "England",
+      "councilTaxBand": "B",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": 12,
+      "leaseYearsRemaining": 941,
+      "tenureMessage": null,
+      "pricePerSqFt": 294.12,
+      "sizeSqFt": 748,
+      "keyFeatures": [
+        "3 MILES FROM MANCHESTER CITY CENTRE",
+        "OFF STREET PARKING",
+        "DRIVEWAY",
+        "GARRAGE",
+        "LOW MAINTENENCE GARDEN",
+        "GROUND RENT £6 PAID TWICE PA.",
+        "LEASEHOLD 941 YEARS REMAIN",
+        "COUNCIL TAX BAND B | EPC TBD"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Dean Lane Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.85
+        },
+        {
+          "name": "Edge Lane Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.94
+        },
+        {
+          "name": "Failsworth Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.24
+        }
+      ],
+      "features": {
+        "parking": [
+          "Yes"
+        ],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/734af1f8f/96539436/734af1f8f64b10cb3f28715e24540d84.jpeg",
+        "https://media.rightmove.co.uk/property-photo/621ae5168/96539436/621ae51686d51859271e2889ffd21343.jpeg",
+        "https://media.rightmove.co.uk/property-photo/603d5d8b6/96539436/603d5d8b6030ddbc8c8bb6d414379f0e.jpeg",
+        "https://media.rightmove.co.uk/property-photo/706f0b110/96539436/706f0b110de6d53dd5090869a3991049.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3079293a2/96539436/3079293a236eecd366bcee02eb9b5ab8.jpeg",
+        "https://media.rightmove.co.uk/property-photo/91aa48ce1/96539436/91aa48ce1b1af86a8548ef5c202d2a1a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f02162817/96539436/f02162817e03a8821bc23f79d55a8b6d.jpeg",
+        "https://media.rightmove.co.uk/property-photo/8f37decfa/96539436/8f37decfaf764bdb17f8154e267da210.jpeg",
+        "https://media.rightmove.co.uk/property-photo/bc9cdb539/96539436/bc9cdb539980380136083e799b8d6357.jpeg",
+        "https://media.rightmove.co.uk/property-photo/56e608a40/96539436/56e608a40867877437e31841f461247a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/1ae607e01/96539436/1ae607e01fd5c881c2853f60004d8859.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d40b80ffb/96539436/d40b80ffbebc5424ef5064470739be57.jpeg",
+        "https://media.rightmove.co.uk/property-photo/395881dde/96539436/395881dde10a360816254099e6057175.jpeg",
+        "https://media.rightmove.co.uk/property-photo/51a49fe95/96539436/51a49fe95ae489b5d2f9099d6964a346.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b4827957b/96539436/b4827957b76946a2fe8faa5f686e26d1.jpeg",
+        "https://media.rightmove.co.uk/property-photo/4b8a1886e/96539436/4b8a1886e8c1497d055d2fbe6b7efbfe.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/fbf24a4e7/96539436/fbf24a4e7df0ad1c66dd5ff385a40d76.jpeg"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [
+        "https://ryderdutton.co.uk/search?q=CHA260754",
+        "http://upload.reapit.cloud/rydrps/pdf.php?p=CHA260754&t=S"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "0161 524 3010"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 220000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 95427180,
+    "url": "https://www.rightmove.co.uk/properties/95427180",
+    "channel": "buy",
+    "status": "available",
+    "price": 200000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£200,000",
+    "priceQualifier": null,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "propertyType": "Semi-Detached Bungalow",
+    "propertyDescription": "2 bedroom semi-detached bungalow for sale",
+    "displayAddress": "Greenholme Close, New Moston, Manchester, M40",
+    "latitude": 53.516025,
+    "longitude": -2.168203,
+    "tenure": "FREEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "CHAIN FREE | Occupying a quite position on a lovely cul-de-sac, this semi-detached true bungalow would make an ideal purchase for anyone looking to downsize. EPC - D",
+    "keyFeatures": [
+      "CHAIN FREE",
+      "TRUE BUNGALOW",
+      "CUL-DE-SAC",
+      "REQUIRES SOME MODERNISATION",
+      "EASY TO CONVERT BACK TO TWO BEDROOMS",
+      "CLOSE TO COMMUTER LINKS",
+      "TAX BAND B",
+      "EPC D",
+      "FREEHOLD"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/f80b7f756/95427180/f80b7f7567c4b021834075c75641e7da.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/f80b7f756/95427180/f80b7f7567c4b021834075c75641e7da.jpeg",
+      "https://media.rightmove.co.uk/property-photo/cf418be89/95427180/cf418be89c3a2227c832f42df731279b.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3aeef82c6/95427180/3aeef82c66b6f20bb938b1145f03b74c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/0bc5a803f/95427180/0bc5a803f33bab50e9b92e28df792c40.jpeg",
+      "https://media.rightmove.co.uk/property-photo/26c8236eb/95427180/26c8236eb8b7d54c1d3fcf01fd8bf17c.jpeg",
+      "https://media.rightmove.co.uk/property-photo/68501b74f/95427180/68501b74f573a777b4524f7b94fc5947.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2d0c769df/95427180/2d0c769df4733623563a1888ca4507e3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6c11a2d53/95427180/6c11a2d53912baf30b2e83f673741fcb.jpeg",
+      "https://media.rightmove.co.uk/property-photo/cc069cd53/95427180/cc069cd5328c11d104e4238720fe526f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e1ef38373/95427180/e1ef383730415b4a7d752f6d26549a8e.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d671e8e18/95427180/d671e8e18e6d5351b26bad5b4b492833.jpeg",
+      "https://media.rightmove.co.uk/property-photo/687de28ef/95427180/687de28efc0662556f0933b4e1ebd658.jpeg",
+      "https://media.rightmove.co.uk/property-photo/80d09314e/95427180/80d09314ee9197a9e26c6e11f65e772d.jpeg"
+    ],
+    "imageCount": 13,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-11-12T19:09:07Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T19:08:48Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Ryder & Dutton",
+      "branch": "Chadderton",
+      "branchId": 56983,
+      "phone": "0161 524 3010",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Ryder-and-Dutton/Chadderton-56983.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "CHAIN FREE | Occupying a quite position on a lovely cul-de-sac, this semi-detached true bungalow would make an ideal purchase for anyone looking to downsize. EPC - D\n\nOFFERED NO SALE WITH NO CHAIN\n\nOccupying a quiet position on Greenholme Close in New Moston, a lovely cul-de-sac, this semi-detached true bungalow would make an ideal purchase for anyone looking to downsize.\n\nIn need of some modernisation but nevertheless boasting excellent potential with a versatile layout and generous plot. With an impressive rear garden enjoying established plants and shrubbery with easy maintenance patios offering a charming private outdoor space.\n\nInternally you will find a generous lounge with flows open plan into a large, bright dining room. Formerly the 2nd bedroom the option remains to re-install a partition wall depending on your needs. There is then an additional double bedroom, a kitchen and bathroom completing the accommodation.\n\nGreenholme Close is well placed for access to Manchester city centre which is just approximately 5 Miles away, and is easily accessed by the Failsworth Metrolink tram stop just a 5 minute walk away. Additionally, the M60 motorway is a short drive away, which provides access across the North West. Locally, there are an excellent range of amenities and facilities including shops, supermarkets and primary and secondary schools all in walking distance.\n\nAnti-Money Laundering (AML) Checks - As part of making an offer, we’re required by law to complete Anti-Money Laundering (AML) checks to confirm the identity of all purchasers. To cover the cost of this process, a fee of £60 inc VAT per buyer is payable when your offer is accepted. This is a standard requirement for all buyers and helps us ensure your offer can be progressed as quickly and smoothly as possible.",
+      "postcode": "M40 3QD",
+      "ukCountry": "England",
+      "councilTaxBand": "B",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "CHAIN FREE",
+        "TRUE BUNGALOW",
+        "CUL-DE-SAC",
+        "REQUIRES SOME MODERNISATION",
+        "EASY TO CONVERT BACK TO TWO BEDROOMS",
+        "CLOSE TO COMMUTER LINKS",
+        "TAX BAND B",
+        "EPC D",
+        "FREEHOLD"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Failsworth Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.44
+        },
+        {
+          "name": "Moston Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.52
+        },
+        {
+          "name": "Hollinwood Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.93
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/f80b7f756/95427180/f80b7f7567c4b021834075c75641e7da.jpeg",
+        "https://media.rightmove.co.uk/property-photo/cf418be89/95427180/cf418be89c3a2227c832f42df731279b.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3aeef82c6/95427180/3aeef82c66b6f20bb938b1145f03b74c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/0bc5a803f/95427180/0bc5a803f33bab50e9b92e28df792c40.jpeg",
+        "https://media.rightmove.co.uk/property-photo/26c8236eb/95427180/26c8236eb8b7d54c1d3fcf01fd8bf17c.jpeg",
+        "https://media.rightmove.co.uk/property-photo/68501b74f/95427180/68501b74f573a777b4524f7b94fc5947.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2d0c769df/95427180/2d0c769df4733623563a1888ca4507e3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6c11a2d53/95427180/6c11a2d53912baf30b2e83f673741fcb.jpeg",
+        "https://media.rightmove.co.uk/property-photo/cc069cd53/95427180/cc069cd5328c11d104e4238720fe526f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e1ef38373/95427180/e1ef383730415b4a7d752f6d26549a8e.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d671e8e18/95427180/d671e8e18e6d5351b26bad5b4b492833.jpeg",
+        "https://media.rightmove.co.uk/property-photo/687de28ef/95427180/687de28efc0662556f0933b4e1ebd658.jpeg",
+        "https://media.rightmove.co.uk/property-photo/80d09314e/95427180/80d09314ee9197a9e26c6e11f65e772d.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/7b7fc1d4a/95427180/7b7fc1d4a38ccb17a46fd40d2cfdd9f3.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/4bee7ecf8/95427180/4bee7ecf87c094db85bb475b3b6ee827.png"
+      ],
+      "brochureUrls": [
+        "https://ryderdutton.co.uk/search?q=CEN261272",
+        "http://upload.reapit.cloud/rydrps/pdf.php?p=CEN261272&t=S"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "0161 524 3010"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 200000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96538167,
+    "url": "https://www.rightmove.co.uk/properties/96538167",
+    "channel": "buy",
+    "status": "available",
+    "price": 220000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£220,000",
+    "priceQualifier": "Offers Over",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "propertyType": "Terraced",
+    "propertyDescription": "2 bedroom terraced house for sale",
+    "displayAddress": "Dunstable Street, Levenshulme, Manchester, M19",
+    "latitude": 53.445687,
+    "longitude": -2.18857,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": 871,
+    "summary": "A deceptively spacious two-bedroom property, situated on Dunstable Street, offering an impressive 871 sq. ft. of accommodation arranged over two floors. Requiring modernisation throughout, the property presents an excellent opportunity for prospective buyers looking to create a home tailored to t...",
+    "keyFeatures": [
+      "VACANT POSSESSION",
+      "Two generous double bedrooms",
+      "Requires modernisation throughout",
+      "Two spacious reception rooms",
+      "Approximately 871 sq. ft.",
+      "Low-maintenance paved rear garden",
+      "Excellent first time buyer/investment opportunity"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/5e2439bf7/96538167/5e2439bf72ba1278ac4a5e99e85fbdaf.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/5e2439bf7/96538167/5e2439bf72ba1278ac4a5e99e85fbdaf.jpeg",
+      "https://media.rightmove.co.uk/property-photo/90e6d3605/96538167/90e6d360585b01eb94bc4c8f6e999f8a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/4a6f3490b/96538167/4a6f3490b6fce22c6b8ff36ba92ec087.jpeg",
+      "https://media.rightmove.co.uk/property-photo/696754faa/96538167/696754faa9fc8b05a7186bd964c19c64.jpeg",
+      "https://media.rightmove.co.uk/property-photo/22597fed1/96538167/22597fed12d3bcf1eb90d4da3b166bce.jpeg",
+      "https://media.rightmove.co.uk/property-photo/a202e01e0/96538167/a202e01e04c1d1a49bac4a00dc08da5f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5eba48cdc/96538167/5eba48cdc767f4431b2a1132f9b5bc7a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/ef1d3f431/96538167/ef1d3f4315470ec83298f9a1a607ee69.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6baf73da4/96538167/6baf73da41784963f5191feab2428e42.jpeg",
+      "https://media.rightmove.co.uk/property-photo/2ed587b08/96538167/2ed587b0891e9cc0ce06a376e5778138.jpeg",
+      "https://media.rightmove.co.uk/property-photo/c2d12fb3e/96538167/c2d12fb3e122072b676ae314ceb4f269.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5e982ee72/96538167/5e982ee723de18b8df5ad77a76c67ac7.jpeg",
+      "https://media.rightmove.co.uk/property-photo/649cb304b/96538167/649cb304b1ca69845ca44b7585f243b3.jpeg"
+    ],
+    "imageCount": 13,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T17:32:52Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T17:38:04Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Philip James Kennedy",
+      "branch": "Heaton Moor",
+      "branchId": 7571,
+      "phone": "0161 524 3546",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Philip-James-Kennedy/Heaton-Moor-7571.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "A deceptively spacious two-bedroom property, situated on Dunstable Street, offering an impressive 871 sq. ft. of accommodation arranged over two floors. Requiring modernisation throughout, the property presents an excellent opportunity for prospective buyers looking to create a home tailored to their own tastes and requirements. Boasting two generous reception rooms, two double bedrooms and a paved rear garden, the property is sure to appeal to first-time buyers and investors alike.\n\nThe property consists of a welcoming entrance hallway housing the stairs to the first floor. To the front of the property is a well-proportioned living room, offering ample space for freestanding living furniture. Following is a particularly spacious dining room, providing excellent additional reception space and access through to the kitchen.\n\nTo the rear of the property is a fitted kitchen, offering excellent potential for modernisation, with a door providing direct access to the rear garden.\n\nThe first floor reveals two generously proportioned double bedrooms, with the principal bedroom extending the full width of the property. These rooms are serviced by a particularly spacious three-piece family bathroom, comprising a corner bath, hand wash basin and WC. Completing the first floor is a useful storage cupboard accessed from the landing.\n\nExternally, to the front of the property is on-street parking, whilst to the rear is a low-maintenance paved garden, providing ample space for garden furniture and outdoor dining.",
+      "postcode": "M19 3BU",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": 874,
+      "tenureMessage": null,
+      "pricePerSqFt": 252.58,
+      "sizeSqFt": 871,
+      "keyFeatures": [
+        "VACANT POSSESSION",
+        "Two generous double bedrooms",
+        "Requires modernisation throughout",
+        "Two spacious reception rooms",
+        "Approximately 871 sq. ft.",
+        "Low-maintenance paved rear garden",
+        "Excellent first time buyer/investment opportunity"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Levenshulme Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.2
+        },
+        {
+          "name": "Ryder Brow Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.99
+        },
+        {
+          "name": "Mauldeth Road Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.17
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/5e2439bf7/96538167/5e2439bf72ba1278ac4a5e99e85fbdaf.jpeg",
+        "https://media.rightmove.co.uk/property-photo/90e6d3605/96538167/90e6d360585b01eb94bc4c8f6e999f8a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/4a6f3490b/96538167/4a6f3490b6fce22c6b8ff36ba92ec087.jpeg",
+        "https://media.rightmove.co.uk/property-photo/696754faa/96538167/696754faa9fc8b05a7186bd964c19c64.jpeg",
+        "https://media.rightmove.co.uk/property-photo/22597fed1/96538167/22597fed12d3bcf1eb90d4da3b166bce.jpeg",
+        "https://media.rightmove.co.uk/property-photo/a202e01e0/96538167/a202e01e04c1d1a49bac4a00dc08da5f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5eba48cdc/96538167/5eba48cdc767f4431b2a1132f9b5bc7a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/ef1d3f431/96538167/ef1d3f4315470ec83298f9a1a607ee69.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6baf73da4/96538167/6baf73da41784963f5191feab2428e42.jpeg",
+        "https://media.rightmove.co.uk/property-photo/2ed587b08/96538167/2ed587b0891e9cc0ce06a376e5778138.jpeg",
+        "https://media.rightmove.co.uk/property-photo/c2d12fb3e/96538167/c2d12fb3e122072b676ae314ceb4f269.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5e982ee72/96538167/5e982ee723de18b8df5ad77a76c67ac7.jpeg",
+        "https://media.rightmove.co.uk/property-photo/649cb304b/96538167/649cb304b1ca69845ca44b7585f243b3.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/ce82bcfd1/96538167/ce82bcfd13a646a34672dcab65832a50.jpeg"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/794767a64/96538167/794767a64c8104a4780f3950f882c629.png"
+      ],
+      "brochureUrls": [],
+      "virtualTourCount": 1,
+      "agentPhone": "0161 524 3546"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 220000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96537621,
+    "url": "https://www.rightmove.co.uk/properties/96537621",
+    "channel": "buy",
+    "status": "available",
+    "price": 170000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£170,000",
+    "priceQualifier": null,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "propertyType": "Semi-Detached",
+    "propertyDescription": "2 bedroom semi-detached house for sale",
+    "displayAddress": "Sandileigh Avenue, Brinnington",
+    "latitude": 53.424291,
+    "longitude": -2.136929,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Being sold with NO ONWARD CHAIN, this property sits on a GENEROUSLY SIZED PLOT with a WRAP AROUND GARDEN to THREE SIDES and offers ample POTENTIAL to IMPROVE and put your own stamp onto. Boasting TWO BEDROOMS, a bathroom, a landing that features a window that allows the natura...",
+    "keyFeatures": [
+      "WRAP AROUND GARDENS to THREE SIDES",
+      "Generously Sized Plot",
+      "Potential to Extend STPP",
+      "NO CHAIN and POTENTIAL to IMPROVE",
+      "'Quiet' CUL-DE-SAC",
+      "Great Location for Shops & Transport Link"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/78b917e5c/96537621/78b917e5c6aaf3ecdf4c58c22444556a.png",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/78b917e5c/96537621/78b917e5c6aaf3ecdf4c58c22444556a.png",
+      "https://media.rightmove.co.uk/property-photo/867827aa0/96537621/867827aa09336250af3e6b12c8912939.png",
+      "https://media.rightmove.co.uk/property-photo/9e6ba255e/96537621/9e6ba255eea4e45b7981eb25b742e0d5.png",
+      "https://media.rightmove.co.uk/property-photo/95c237072/96537621/95c237072b97bfbc74757f58c7d808bb.png",
+      "https://media.rightmove.co.uk/property-photo/e89595bd6/96537621/e89595bd6cee20025117e35adb8894b1.png",
+      "https://media.rightmove.co.uk/property-photo/45da7f58e/96537621/45da7f58eafeea1b811548d7df31c154.png",
+      "https://media.rightmove.co.uk/property-photo/4c58f0ea6/96537621/4c58f0ea660dcac0840644bd0819389d.png",
+      "https://media.rightmove.co.uk/property-photo/19f0ff02d/96537621/19f0ff02d1a069dd0a0a7672ae513e38.png",
+      "https://media.rightmove.co.uk/property-photo/c91c94aef/96537621/c91c94aef29bc30be99ee47cc67f6306.png",
+      "https://media.rightmove.co.uk/property-photo/2a25cccd7/96537621/2a25cccd72c7926cb52f6679f1453e39.png",
+      "https://media.rightmove.co.uk/property-photo/baba5354e/96537621/baba5354e5a3ab1b1283d8630512c5e9.png",
+      "https://media.rightmove.co.uk/property-photo/64c69dd83/96537621/64c69dd8386ec22d62bff8275d8063c7.png",
+      "https://media.rightmove.co.uk/property-photo/88bd3fb0f/96537621/88bd3fb0ff607619030c9d0526cccf22.png",
+      "https://media.rightmove.co.uk/property-photo/3ddc975fc/96537621/3ddc975fc8c3b042d7850f1c73707a68.png",
+      "https://media.rightmove.co.uk/property-photo/c4a41204c/96537621/c4a41204c18d47fef6e35ce0bf99d751.png",
+      "https://media.rightmove.co.uk/property-photo/f8c930460/96537621/f8c930460ed05eda3b16ea69776a694b.png",
+      "https://media.rightmove.co.uk/property-photo/58c76bcd1/96537621/58c76bcd1134a797a92c666dc2cd90fa.png",
+      "https://media.rightmove.co.uk/property-photo/2ba9e8edb/96537621/2ba9e8edb587301dd7a15ed852e61c01.png"
+    ],
+    "imageCount": 18,
+    "floorplanCount": 0,
+    "firstListedAt": "2026-12-16T17:14:43Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T17:20:06Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Edward Mellor Ltd",
+      "branch": "Woodley",
+      "branchId": 43167,
+      "phone": "0161 524 7283",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Edward-Mellor-Ltd/Woodley-43167.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Being sold with NO ONWARD CHAIN, this property sits on a GENEROUSLY SIZED PLOT with a WRAP AROUND GARDEN to THREE SIDES and offers ample POTENTIAL to IMPROVE and put your own stamp onto.\n\nBoasting TWO BEDROOMS, a bathroom, a landing that features a window that allows the natural light to beam throughout the upstairs. On the ground floor there is a bay fronted lounge, a kitchen/diner at the rear of the property and an under stairs storage cupboard.\n\nDue to the size of the plot at the side and rear there is POTENTIAL TO EXTEND STPP like other properties have done in the area. There is currently a detached OUTBUILDING that can be found at the side of the garden.\n\nThe home is situated ATTRACTIVELY due to being situated on a CUL-DE-SAC in a HIGHLY SOUGHT AFTER, 'lovely, quiet' and convenient area of Brinnington - located off Brinnington Road. Which is within walking distance to a variety of excellent local amenities including shops, the local doctors & pharmacy, food/drink establishments, REDDISH VALE Nature Reserve and reputable schools are nearby, such as Highfields Collage and Westmoreland Primary.\n\nFor commuters, there are convenient TRANSPORT LINKS on your doorstep including bus routes directly to Stockport Centre from Brinnington Road and secondary schools. Down the road is Portwood Roundabout and the M60, making it an ideal location for professionals travelling to Manchester or Stockport.\n\nAs well as the property being perfect for a home, it could also be a brilliant BUY-TO-LET Investment opportunity, with a potential monthly rental income of around £1200, due to the convenient location.\n\nPlease get in touch with the Edward Mellor Woodley Branch to arrange a viewing as soon as possible. It is definitely one to see in person, to imagine yourself living here and to make it your own home.",
+      "postcode": "SK5 8AJ",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": null,
+      "leaseYearsRemaining": null,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "WRAP AROUND GARDENS to THREE SIDES",
+        "Generously Sized Plot",
+        "Potential to Extend STPP",
+        "NO CHAIN and POTENTIAL to IMPROVE",
+        "'Quiet' CUL-DE-SAC",
+        "Great Location for Shops &amp; Transport Link"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Brinnington Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.54
+        },
+        {
+          "name": "Bredbury Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.09
+        },
+        {
+          "name": "Reddish South Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 1.19
+        }
+      ],
+      "features": {
+        "parking": [
+          "Private"
+        ],
+        "garden": [
+          "Front garden",
+          "Enclosed garden",
+          "Rear garden"
+        ],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/78b917e5c/96537621/78b917e5c6aaf3ecdf4c58c22444556a.png",
+        "https://media.rightmove.co.uk/property-photo/867827aa0/96537621/867827aa09336250af3e6b12c8912939.png",
+        "https://media.rightmove.co.uk/property-photo/9e6ba255e/96537621/9e6ba255eea4e45b7981eb25b742e0d5.png",
+        "https://media.rightmove.co.uk/property-photo/95c237072/96537621/95c237072b97bfbc74757f58c7d808bb.png",
+        "https://media.rightmove.co.uk/property-photo/e89595bd6/96537621/e89595bd6cee20025117e35adb8894b1.png",
+        "https://media.rightmove.co.uk/property-photo/45da7f58e/96537621/45da7f58eafeea1b811548d7df31c154.png",
+        "https://media.rightmove.co.uk/property-photo/4c58f0ea6/96537621/4c58f0ea660dcac0840644bd0819389d.png",
+        "https://media.rightmove.co.uk/property-photo/19f0ff02d/96537621/19f0ff02d1a069dd0a0a7672ae513e38.png",
+        "https://media.rightmove.co.uk/property-photo/c91c94aef/96537621/c91c94aef29bc30be99ee47cc67f6306.png",
+        "https://media.rightmove.co.uk/property-photo/2a25cccd7/96537621/2a25cccd72c7926cb52f6679f1453e39.png",
+        "https://media.rightmove.co.uk/property-photo/baba5354e/96537621/baba5354e5a3ab1b1283d8630512c5e9.png",
+        "https://media.rightmove.co.uk/property-photo/64c69dd83/96537621/64c69dd8386ec22d62bff8275d8063c7.png",
+        "https://media.rightmove.co.uk/property-photo/88bd3fb0f/96537621/88bd3fb0ff607619030c9d0526cccf22.png",
+        "https://media.rightmove.co.uk/property-photo/3ddc975fc/96537621/3ddc975fc8c3b042d7850f1c73707a68.png",
+        "https://media.rightmove.co.uk/property-photo/c4a41204c/96537621/c4a41204c18d47fef6e35ce0bf99d751.png",
+        "https://media.rightmove.co.uk/property-photo/f8c930460/96537621/f8c930460ed05eda3b16ea69776a694b.png",
+        "https://media.rightmove.co.uk/property-photo/58c76bcd1/96537621/58c76bcd1134a797a92c666dc2cd90fa.png",
+        "https://media.rightmove.co.uk/property-photo/2ba9e8edb/96537621/2ba9e8edb587301dd7a15ed852e61c01.png"
+      ],
+      "floorplanUrls": [],
+      "epcUrls": [],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "0161 524 7283"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 170000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 95904777,
+    "url": "https://www.rightmove.co.uk/properties/95904777",
+    "channel": "buy",
+    "status": "available",
+    "price": 210000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£210,000",
+    "priceQualifier": "Offers in Region of",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "propertyType": "Apartment",
+    "propertyDescription": "1 bedroom apartment for sale",
+    "displayAddress": "Flat A604, Oxygen Tower, 50 Store Street, Manchester, Greater Manchester",
+    "latitude": 53.48035,
+    "longitude": -2.224833,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Luxury One - bedroom apartment in Oxygen Towers, Manchester City Centre, offering stunning city views, premium amenities, 24-hour concierge and strong investment potential.",
+    "keyFeatures": [
+      "Highest 25m Pool in Manchester.",
+      "Excellent Gym, spin studio & spa facilities",
+      "24 hr. Concierge facilities",
+      "Relaxing cinema room",
+      "Stunning one-bedroom apartment",
+      "Spacious open plan living area",
+      "Private balcony",
+      "Secure fob entry system",
+      "EWS1 form with A1 rating in place"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/c5a5af2e4/95904777/c5a5af2e4e7f84fa643b0b0232446706.png",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/c5a5af2e4/95904777/c5a5af2e4e7f84fa643b0b0232446706.png",
+      "https://media.rightmove.co.uk/property-photo/bcb927548/95904777/bcb927548b623bc3b14458b423eebc49.png",
+      "https://media.rightmove.co.uk/property-photo/904f13e12/95904777/904f13e1211372af5192f057b6c5050a.png",
+      "https://media.rightmove.co.uk/property-photo/2db8ecf53/95904777/2db8ecf53f0eae760e2067e01f07d8d4.png",
+      "https://media.rightmove.co.uk/property-photo/7138e00b6/95904777/7138e00b67737901b6cb6067bebe7274.png",
+      "https://media.rightmove.co.uk/property-photo/45fe9920c/95904777/45fe9920c86f8cd41236d699cc3bf926.png",
+      "https://media.rightmove.co.uk/property-photo/42e8b6a5a/95904777/42e8b6a5a27edeb6c8ea409ffa993247.png",
+      "https://media.rightmove.co.uk/property-photo/e2f3dd642/95904777/e2f3dd6426c5e60a7e771fd736f142ee.png",
+      "https://media.rightmove.co.uk/property-photo/01a0602ce/95904777/01a0602ce58afd207e9a5753467e2454.jpeg",
+      "https://media.rightmove.co.uk/property-photo/e8e2247bf/95904777/e8e2247bf4d8bff3c26cc45b255c9307.jpeg",
+      "https://media.rightmove.co.uk/property-photo/5e92a8317/95904777/5e92a8317aa2b826f375425cd1c937d6.png",
+      "https://media.rightmove.co.uk/property-photo/520fd21d3/95904777/520fd21d360600010491ef31af64770a.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9a56e7bde/95904777/9a56e7bdef051a6f0594c965184f7932.jpeg",
+      "https://media.rightmove.co.uk/property-photo/9da9a39c7/95904777/9da9a39c787a059c0061bcf5bc0dce1e.png",
+      "https://media.rightmove.co.uk/property-photo/938a82d54/95904777/938a82d54e7cc5774e1226b6cae8d3b3.jpeg"
+    ],
+    "imageCount": 15,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-11-27T09:43:46Z",
+    "listingUpdateReason": "price_reduced",
+    "listingUpdatedAt": "2026-12-16T17:10:03Z",
+    "addedOrReduced": "Reduced yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Urban Estates",
+      "branch": "Manchester",
+      "branchId": 291851,
+      "phone": "0161 524 4272",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Urban-Estates/Manchester-291851.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Luxury One - Bedroom Apartment for Sale – Oxygen Towers, Manchester City Centre\r\n\r\nA beautifully presented one-bedroom apartment on the 12th floor of the iconic Oxygen Towers in Manchester City Centre. Ideally positioned near Piccadilly Station, Ancoats and the Northern Quarter, this modern apartment offers stylish city living and excellent convenience. Perfect for professionals or investors, it boasts open-plan living, floor-to-ceiling windows and approximately 520 sq ft of high-specification interiors with impressive city views.\r\n\r\nResidents enjoy an outstanding range of on-site facilities, including a spa, sauna, 25m swimming pool, fully equipped gym and cinema room, within one of Manchester's most desirable developments.\r\n\r\nKey Features:\r\n\r\nPrime city-centre location near Piccadilly Station, Ancoats & Northern Quarter\r\n\r\n24-hour concierge service\r\n\r\nLuxury 1-bedroom apartment in landmark Oxygen Towers\r\n\r\nSpacious open-plan living with floor-to-ceiling windows and city views\r\n\r\nHigh-specification interiors throughout\r\n\r\nExclusive resident facilities:\r\n\r\nOn-site gym and spin studio\r\n\r\n25m swimming pool\r\n\r\nSpa\r\n\r\nCinema room\r\n\r\nSauna\r\n\r\nCommunal workspace with free high-speed Wi-Fi\r\n\r\nAdditional Information:\r\n\r\nLeasehold: 245 years from 2026\r\n\r\nService Charge: £1,954.21 p.a.\r\n\r\nGround Rent: £275 p.a.\r\n\r\nGround rent reviewed in line with RPI every 5 years (next review 2026)\r\n\r\nEWS1 Form: A1 rating\r\n\r\nEstimated Rental Income: £1,550 pcm\r\n\r\nAn excellent opportunity to purchase a stylish city-centre apartment in a landmark development, offering premium resident facilities and attractive buy-to-let investment potential.\r\n\r\nReply to arrange a scheduled viewing!",
+      "postcode": "M1 2FS",
+      "ukCountry": "England",
+      "councilTaxBand": "D",
+      "councilTaxExempt": false,
+      "annualServiceCharge": 1954,
+      "annualGroundRent": 275,
+      "leaseYearsRemaining": 241,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "Highest 25m Pool in Manchester.",
+        "Excellent Gym, spin studio &amp; spa facilities",
+        "24 hr. Concierge facilities",
+        "Relaxing cinema room",
+        "Stunning one-bedroom apartment",
+        "Spacious open plan living area",
+        "Private balcony",
+        "Secure fob entry system",
+        "EWS1 form with A1 rating in place"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "New Islington Tram Stop",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.21
+        },
+        {
+          "name": "Manchester Piccadilly Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.32
+        },
+        {
+          "name": "Holt Town",
+          "types": [
+            "TRAM"
+          ],
+          "distanceMiles": 0.47
+        }
+      ],
+      "features": {
+        "parking": [],
+        "garden": [],
+        "heating": [],
+        "electricity": [],
+        "water": [],
+        "sewerage": [],
+        "broadband": [],
+        "accessibility": [
+          "Level access"
+        ]
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": true,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/c5a5af2e4/95904777/c5a5af2e4e7f84fa643b0b0232446706.png",
+        "https://media.rightmove.co.uk/property-photo/bcb927548/95904777/bcb927548b623bc3b14458b423eebc49.png",
+        "https://media.rightmove.co.uk/property-photo/904f13e12/95904777/904f13e1211372af5192f057b6c5050a.png",
+        "https://media.rightmove.co.uk/property-photo/2db8ecf53/95904777/2db8ecf53f0eae760e2067e01f07d8d4.png",
+        "https://media.rightmove.co.uk/property-photo/7138e00b6/95904777/7138e00b67737901b6cb6067bebe7274.png",
+        "https://media.rightmove.co.uk/property-photo/45fe9920c/95904777/45fe9920c86f8cd41236d699cc3bf926.png",
+        "https://media.rightmove.co.uk/property-photo/42e8b6a5a/95904777/42e8b6a5a27edeb6c8ea409ffa993247.png",
+        "https://media.rightmove.co.uk/property-photo/e2f3dd642/95904777/e2f3dd6426c5e60a7e771fd736f142ee.png",
+        "https://media.rightmove.co.uk/property-photo/01a0602ce/95904777/01a0602ce58afd207e9a5753467e2454.jpeg",
+        "https://media.rightmove.co.uk/property-photo/e8e2247bf/95904777/e8e2247bf4d8bff3c26cc45b255c9307.jpeg",
+        "https://media.rightmove.co.uk/property-photo/5e92a8317/95904777/5e92a8317aa2b826f375425cd1c937d6.png",
+        "https://media.rightmove.co.uk/property-photo/520fd21d3/95904777/520fd21d360600010491ef31af64770a.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9a56e7bde/95904777/9a56e7bdef051a6f0594c965184f7932.jpeg",
+        "https://media.rightmove.co.uk/property-photo/9da9a39c7/95904777/9da9a39c787a059c0061bcf5bc0dce1e.png",
+        "https://media.rightmove.co.uk/property-photo/938a82d54/95904777/938a82d54e7cc5774e1226b6cae8d3b3.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/a8134621a/95904777/a8134621a8b39325cce1fc9e737c61b0.png"
+      ],
+      "epcUrls": [
+        "https://media.rightmove.co.uk/property-epc/735334732/95904777/73533473235a6e04bfd1c4027dd74032.png",
+        "https://media.rightmove.co.uk/property-epc/e50ee125a/95904777/e50ee125a423ab6631888b36c1752c9c.png",
+        "https://find-energy-certificate.service.gov.uk/energy-certificate/0390-3371-5010-2829-8211"
+      ],
+      "brochureUrls": [],
+      "virtualTourCount": 0,
+      "agentPhone": "0161 524 4272"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 210000,
+    "previousStatus": "available"
+  },
+  {
+    "id": 96535938,
+    "url": "https://www.rightmove.co.uk/properties/96535938",
+    "channel": "buy",
+    "status": "available",
+    "price": 210000,
+    "priceCurrency": "GBP",
+    "priceFrequency": null,
+    "displayPrice": "£210,000",
+    "priceQualifier": "Offers Over",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "propertyType": "Terraced",
+    "propertyDescription": "3 bedroom terraced house for sale",
+    "displayAddress": "Eastwood Road, Manchester",
+    "latitude": 53.516319,
+    "longitude": -2.160435,
+    "tenure": "LEASEHOLD",
+    "floorAreaSqFt": null,
+    "summary": "Located on Eastwood Road in New Moston, Manchester, this well-presented mid town house offers a delightful living space perfect for families or professionals alike. Boasting three bedrooms, this property provides ample room for relaxation and personalisation. The single reception room is inviting...",
+    "keyFeatures": [
+      "Well presented town house",
+      "3 bedrooms",
+      "UPVC double glazing",
+      "Electric heating",
+      "Close to transport links",
+      "Short walk to Nuthurst Park",
+      "Near local amenities",
+      "1 spacious reception room",
+      "Popular Manchester location",
+      "Viewing recommended"
+    ],
+    "imageUrl": "https://media.rightmove.co.uk/property-photo/6bd7f6a31/96535938/6bd7f6a31a17940e9a0323a49980e4c3.jpeg",
+    "imageUrls": [
+      "https://media.rightmove.co.uk/property-photo/6bd7f6a31/96535938/6bd7f6a31a17940e9a0323a49980e4c3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/466b97c41/96535938/466b97c412382a88e04f23efe863ac00.jpeg",
+      "https://media.rightmove.co.uk/property-photo/87a8e8957/96535938/87a8e89578f40ab8a6345216c3058c27.jpeg",
+      "https://media.rightmove.co.uk/property-photo/6ffb3ecbf/96535938/6ffb3ecbf698f7032b514a914b698094.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b26803f3b/96535938/b26803f3b0663c77f737dff69bbc32ca.jpeg",
+      "https://media.rightmove.co.uk/property-photo/aad4114db/96535938/aad4114dbf42b4fd69ea6c61c23f9d07.jpeg",
+      "https://media.rightmove.co.uk/property-photo/14a7d4b83/96535938/14a7d4b8393bfad0c6a979736f417c3f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/47a461b53/96535938/47a461b536a6d3e87a31d6dd583cfc8f.jpeg",
+      "https://media.rightmove.co.uk/property-photo/14bce1e8b/96535938/14bce1e8befde63e10fefa5d1e7efea3.jpeg",
+      "https://media.rightmove.co.uk/property-photo/cce2bc84e/96535938/cce2bc84eba45b081a733d583591a760.jpeg",
+      "https://media.rightmove.co.uk/property-photo/83e20c85a/96535938/83e20c85a99e750f726e688aa4ac4020.jpeg",
+      "https://media.rightmove.co.uk/property-photo/f2ff2d3ab/96535938/f2ff2d3ab6281749fc0a0f8d38e69891.jpeg",
+      "https://media.rightmove.co.uk/property-photo/3fa9bf34c/96535938/3fa9bf34cf0bad54c2b6f228111386ef.jpeg",
+      "https://media.rightmove.co.uk/property-photo/fa69813b7/96535938/fa69813b740a6d14710fcfb7619f2bdd.jpeg",
+      "https://media.rightmove.co.uk/property-photo/47c08a0bf/96535938/47c08a0bf03848cfd23b67c52a6233a9.jpeg",
+      "https://media.rightmove.co.uk/property-photo/b8b52521f/96535938/b8b52521ff4a28a92a8437101ab88024.jpeg",
+      "https://media.rightmove.co.uk/property-photo/88fdc4877/96535938/88fdc4877f7fa86910d53fa962db6352.jpeg",
+      "https://media.rightmove.co.uk/property-photo/bc7c3e3aa/96535938/bc7c3e3aa9190568da00d939fae447da.jpeg",
+      "https://media.rightmove.co.uk/property-photo/d7b732828/96535938/d7b732828ce09524c7039d105cda7998.jpeg",
+      "https://media.rightmove.co.uk/property-photo/50495b956/96535938/50495b95661258bf393407bbbf5cf83b.jpeg"
+    ],
+    "imageCount": 20,
+    "floorplanCount": 1,
+    "firstListedAt": "2026-12-16T16:48:03Z",
+    "listingUpdateReason": "new",
+    "listingUpdatedAt": "2026-12-16T16:53:07Z",
+    "addedOrReduced": "Added yesterday",
+    "letAvailableDate": null,
+    "isNewHome": false,
+    "isAuction": false,
+    "isFeatured": false,
+    "agent": {
+      "name": "Hunters",
+      "branch": "Oldham",
+      "branchId": 76561,
+      "phone": "0161 524 7876",
+      "branchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Hunters/Oldham-76561.html"
+    },
+    "searchInput": "Manchester",
+    "scrapedAt": "2026-12-17T04:47:57.106Z",
+    "details": {
+      "description": "Located on Eastwood Road in New Moston, Manchester, this well-presented mid town house offers a delightful living space perfect for families or professionals alike. Boasting three bedrooms, this property provides ample room for relaxation and personalisation. The single reception room is inviting and serves as an ideal space for entertaining guests or enjoying quiet evenings at home.\n\nThe house features a modern bathroom, ensuring comfort and convenience for all residents. With UPVC double glazing throughout, you can enjoy a warm and quiet environment, making it a perfect retreat from the hustle and bustle of city life.\n\nSituated in a convenient and popular location, this property is just a short walk from Nuthurst Park, providing an excellent opportunity for outdoor activities and leisurely strolls. Additionally, local amenities are within easy reach, ensuring that daily necessities are never far away.\n\nThe proximity to transport links further enhances its appeal, making commuting and exploring the wider Manchester area a breeze.\n\nThis charming terraced house on Eastwood Road is an excellent opportunity for anyone looking to settle in a welcoming community while enjoying the benefits of modern living. Don't miss your chance to make this lovely property your new home.\n\nKitchen - 10'10\" x 7'4\" - The kitchen is a vibrant and modern space fitted with glossy red cabinetry paired with sleek black tiled splashbacks. The room is well lit by a large window above the stainless steel sink that overlooks the garden, allowing plenty of natural light to fill the room. With built-in appliances including an oven, hob, extractor, fridge freezer and washing machine, the kitchen offers both style and practicality. Ample worktop space and storage cupboards complete this well-equipped kitchen area.\n\nLounge/Diner - 21'3\" x 13'10\" - The lounge and dining area is a bright and spacious room with a generous open plan layout. Light floods in through the large rear window and double doors that lead out to the garden, making it an inviting space for relaxing or entertaining. The room features warm wood effect flooring and a subtle textured wall finish, creating a comfortable atmosphere. There is ample space for both comfortable seating and a dining table, with built-in storage cupboards adding practical touches. Fischer electric radiator.\n\nLanding - The landing area is carpeted in a soft grey and features white balustrades and walls which create a fresh and airy feel. This compact space provides access to the first-floor rooms and looks down towards the hallway and entrance below.\n\nBedroom 1 - 14'11\" x 8'3\" - The main bedroom is a bright, airy room with neutral décor and plush carpeting in grey, creating a cosy retreat. A large window with leaded glass panels allows natural light to fill the room, while built-in wardrobes provide plentiful storage without compromising space. The room is large enough to easily accommodate a double bed and bedside tables.\n\nBedroom 2 - 10'4\" x 5'7\" - This smaller bedroom is carpeted in beige and features crisp white walls, making it a flexible space. A leaded glass window lets in natural light, and built-in shelving adds useful storage and display space.\n\nBedroom 3 - 13'8\" x 8'3\" - This bedroom features a bright atmosphere with white walls and striking blue carpeting. The leaded window overlooks the garden, and the room offers a good amount of floor space suitable for a single or small double bed and freestanding furnishings.\n\nBathroom - 10'2\" x 5'7\" - The bathroom is tastefully finished with wood effect flooring and walls clad in a warm-toned marble style. It is fitted with a modern white suite including a bath, a separate shower cubicle, a vanity unit with a basin, and a toilet. A frosted window provides natural light and ventilation, creating a bright and fresh space.\n\nRear Garden - The rear garden is mostly laid to lawn with a sizeable decked area ideal for outdoor seating and dining. The garden is enclosed by fencing and enjoys a degree of privacy, making it a pleasant space for relaxing or entertaining. Beyond the garden, there are brick-built garages providing practical storage solutions.\n\nGarage - At the rear of the property, there is a brick-built garage offering additional storage or parking options. This is accessible from Hadden Ave at the rear of the property.\n\nFront Exterior - The front exterior of the property features a small paved front garden with raised brick walls and a central stone feature. The façade combines brick and white panel detailing with a leaded glass front door that adds character. This neat frontage offers a welcoming approach to the home.",
+      "postcode": "M40 3TF",
+      "ukCountry": "England",
+      "councilTaxBand": "A",
+      "councilTaxExempt": false,
+      "annualServiceCharge": null,
+      "annualGroundRent": 20,
+      "leaseYearsRemaining": 946,
+      "tenureMessage": null,
+      "pricePerSqFt": null,
+      "sizeSqFt": null,
+      "keyFeatures": [
+        "Well presented town house",
+        "3 bedrooms",
+        "UPVC double glazing",
+        "Electric heating",
+        "Close to transport links",
+        "Short walk to Nuthurst Park",
+        "Near local amenities",
+        "1 spacious reception room",
+        "Popular Manchester location",
+        "Viewing recommended"
+      ],
+      "rooms": [],
+      "nearestStations": [
+        {
+          "name": "Failsworth Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.43
+        },
+        {
+          "name": "Hollinwood Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.62
+        },
+        {
+          "name": "Moston Station",
+          "types": [
+            "NATIONAL_TRAIN"
+          ],
+          "distanceMiles": 0.65
+        }
+      ],
+      "features": {
+        "parking": [
+          "Garage"
+        ],
+        "garden": [
+          "Yes"
+        ],
+        "heating": [
+          "Electric"
+        ],
+        "electricity": [
+          "Mains supply"
+        ],
+        "water": [
+          "Mains supply"
+        ],
+        "sewerage": [
+          "Mains supply"
+        ],
+        "broadband": [],
+        "accessibility": []
+      },
+      "floodedInLastFiveYears": null,
+      "listedBuilding": null,
+      "lettings": null,
+      "imageUrls": [
+        "https://media.rightmove.co.uk/property-photo/6bd7f6a31/96535938/6bd7f6a31a17940e9a0323a49980e4c3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/466b97c41/96535938/466b97c412382a88e04f23efe863ac00.jpeg",
+        "https://media.rightmove.co.uk/property-photo/87a8e8957/96535938/87a8e89578f40ab8a6345216c3058c27.jpeg",
+        "https://media.rightmove.co.uk/property-photo/6ffb3ecbf/96535938/6ffb3ecbf698f7032b514a914b698094.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b26803f3b/96535938/b26803f3b0663c77f737dff69bbc32ca.jpeg",
+        "https://media.rightmove.co.uk/property-photo/aad4114db/96535938/aad4114dbf42b4fd69ea6c61c23f9d07.jpeg",
+        "https://media.rightmove.co.uk/property-photo/14a7d4b83/96535938/14a7d4b8393bfad0c6a979736f417c3f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/47a461b53/96535938/47a461b536a6d3e87a31d6dd583cfc8f.jpeg",
+        "https://media.rightmove.co.uk/property-photo/14bce1e8b/96535938/14bce1e8befde63e10fefa5d1e7efea3.jpeg",
+        "https://media.rightmove.co.uk/property-photo/cce2bc84e/96535938/cce2bc84eba45b081a733d583591a760.jpeg",
+        "https://media.rightmove.co.uk/property-photo/83e20c85a/96535938/83e20c85a99e750f726e688aa4ac4020.jpeg",
+        "https://media.rightmove.co.uk/property-photo/f2ff2d3ab/96535938/f2ff2d3ab6281749fc0a0f8d38e69891.jpeg",
+        "https://media.rightmove.co.uk/property-photo/3fa9bf34c/96535938/3fa9bf34cf0bad54c2b6f228111386ef.jpeg",
+        "https://media.rightmove.co.uk/property-photo/fa69813b7/96535938/fa69813b740a6d14710fcfb7619f2bdd.jpeg",
+        "https://media.rightmove.co.uk/property-photo/47c08a0bf/96535938/47c08a0bf03848cfd23b67c52a6233a9.jpeg",
+        "https://media.rightmove.co.uk/property-photo/b8b52521f/96535938/b8b52521ff4a28a92a8437101ab88024.jpeg",
+        "https://media.rightmove.co.uk/property-photo/88fdc4877/96535938/88fdc4877f7fa86910d53fa962db6352.jpeg",
+        "https://media.rightmove.co.uk/property-photo/bc7c3e3aa/96535938/bc7c3e3aa9190568da00d939fae447da.jpeg",
+        "https://media.rightmove.co.uk/property-photo/d7b732828/96535938/d7b732828ce09524c7039d105cda7998.jpeg",
+        "https://media.rightmove.co.uk/property-photo/50495b956/96535938/50495b95661258bf393407bbbf5cf83b.jpeg"
+      ],
+      "floorplanUrls": [
+        "https://media.rightmove.co.uk/property-floorplan/1e4f4d520/96535938/1e4f4d5202b678eae8556be8660b8644.jpeg"
+      ],
+      "epcUrls": [],
+      "brochureUrls": [
+        "https://media.rightmove.co.uk/property-brochure/2ca9d799d/96535938/2ca9d799dd8668711932d6f587d10b77.pdf"
+      ],
+      "virtualTourCount": 0,
+      "agentPhone": "0161 524 7876"
+    },
+    "detailsStatus": "ok",
+    "change": "unchanged",
+    "previousPrice": 210000,
+    "previousStatus": "available"
+  }
+]
